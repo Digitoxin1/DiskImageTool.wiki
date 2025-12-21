@@ -179,7 +179,7 @@ the directory as a whole.
 
 ---
 
-## File Entry Context Menu
+## Directory Entry Context Menu
 
 Invoking the context menu on a **directory entry** (including files, directories, or volume
 labels) displays actions that operate on the selected item or items.
