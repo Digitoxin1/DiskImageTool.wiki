@@ -84,7 +84,7 @@ This option does not affect the image format or boot sector selection.
 
 ## Buttons
 
-### OK
+### Ok
 
 - Creates the new disk image using the selected options
 - If **Import Files** is enabled, opens the Import Files dialog after creation
