@@ -47,7 +47,9 @@ Commands for opening, saving, closing, and exiting disk images.
 - **Open**
 - **Reload from Disk**  
   Reloads the image from disk while preserving all modifications using the internal modification stack.
-- **New Image**
+- **New Image**  
+  Creates a new disk image using a predefined format and boot sector.  
+  See [[New Disk Image Dialog|Dialog-New-Disk-Image]].
 - **Save**
 - **Save As**
 - **Save All**
