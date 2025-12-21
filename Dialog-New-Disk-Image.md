@@ -104,5 +104,5 @@ This option does not affect the image format or boot sector selection.
 
 ## See Also
 
-- [[Menu Bar|UI-Menu-Bar]]
+- [[File Menu|UI-Menu-Bar#file]]
 
