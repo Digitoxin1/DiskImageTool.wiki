@@ -13,6 +13,7 @@
 - [[Summary Panel|UI-Summary-Panel]]
 - [[Checksums Panel|UI-Checksums-Panel]]
 - [[Directory and File Panel|UI-Directory-and-File-Panel]]
+- [[Directory and File Panel Context Menus|UI-Directory-and-File-Panel#directory-header-context-menu]]
 - [[Status Bar|UI-Status-Bar]]
 
 ---
