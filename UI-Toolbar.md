@@ -222,6 +222,6 @@ This filter operates independently of image scanning.
 ## See Also
 
 - [[UI Overview|UI-Overview]]
-- [[UI Menu Bar|UI-Menu-Bar]]
+- [[Menu Bar|UI-Menu-Bar]]
 - [[Filters|UI-Menu-Bar#filters]]
 - [[Image Selection Dropdown|UI-Image-Selection-Dropdown]]
