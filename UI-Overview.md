@@ -17,12 +17,12 @@ The main window is divided into several functional areas:
 1. **Menu Bar**  
    Provides access to all major application features. 
 
-   See [[UI Menu Bar|UI-Menu-Bar]] for full details.
+   See [[Menu Bar|UI-Menu-Bar]] for full details.
 
 2. **Toolbar**  
    Provides quick access to commonly used actions.  
 
-   See [[UI Toolbar|UI-Toolbar]] for details.
+   See [[Toolbar|UI-Toolbar]] for details.
 
 3. **Image Selection Dropdown**  
    Displays a list of all currently loaded images and allows selection of the
@@ -37,7 +37,7 @@ The main window is divided into several functional areas:
    Information is organized into sections such as **Title**, **Disk**, **Boot Record**,
    **File System**, **Bootstrap**, and **Checksums**.  
 
-   See [[Image Summary Panel|UI-Summary-Panel]] and [[Checksums Panel|UI-Checksums-Panel]]
+   See [[Summary Panel|UI-Summary-Panel]] and [[Checksums Panel|UI-Checksums-Panel]]
    for details.
 
 5. **Directory and File Panel**  
@@ -81,10 +81,10 @@ At any time:
 
 Detailed documentation for each UI area is available:
 
-- [[UI Menu Bar|UI-Menu-Bar]]
-- [[UI Toolbar|UI-Toolbar]]
+- [[Menu Bar|UI-Menu-Bar]]
+- [[Toolbar|UI-Toolbar]]
 - [[Image Selection Dropdown|UI-Image-Selection-Dropdown]] 
-- [[Image Summary Panel|UI-Summary-Panel]]
+- [[Summary Panel|UI-Summary-Panel]]
 - [[Checksums Panel|UI-Checksums-Panel]]
 - [[Directory and File Panel|UI-Directory-and-File-Panel]]
 - [[Status Bar|UI-Status-Bar]]
