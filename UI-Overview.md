@@ -31,7 +31,7 @@ The main window is divided into several functional areas:
 
    See [[Image Selection Dropdown|UI-Image-Selection-Dropdown]] for details.
 
-4. **Image Summary and Checksums Panels**  
+4. **Summary and Checksums Panels**  
    Displays identification, structural details, and verification data for the
    active image.  
    Information is organized into sections such as **Title**, **Disk**, **Boot Record**,
