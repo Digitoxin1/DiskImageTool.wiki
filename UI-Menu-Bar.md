@@ -266,5 +266,5 @@ Access to project information and application details.
 ## See Also
 
 - [[UI Overview|UI-Overview]]
-- [[UI Toolbar|UI-Toolbar]]
+- [[Toolbar|UI-Toolbar]]
 - [[Image Selection Dropdown|UI-Image-Selection-Dropdown]]
