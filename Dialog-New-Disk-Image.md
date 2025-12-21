@@ -16,7 +16,7 @@ and optionally import files immediately after creation.
 
 ## Screenshot
 
-![New Disk Image Dialog](Images/Dialogs/new-disk-image.png)
+![New Disk Image Dialog](assets/New-Disk-Image-Dialog.png)
 
 ---
 
