@@ -14,3 +14,11 @@
 - [[Checksums Panel|UI-Checksums-Panel]]
 - [[Directory and File Panel|UI-Directory-and-File-Panel]]
 - [[Status Bar|UI-Status-Bar]]
+
+---
+
+### Dialogs
+
+- [[New Disk Image Dialog|Dialog-New-Disk-Image]]
+
+
