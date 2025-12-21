@@ -108,7 +108,5 @@ This option does not affect the image format or boot sector selection.
 
 ## See Also
 
-- [[UI Menu Bar|UI-Menu-Bar]]
-- [[UI Toolbar|UI-Toolbar]]
-- [[Directory and File View|UI-Directory-and-File-View]]
-- [[Import Files Dialog|Dialog-Import-Files]]
+- [[Menu Bar|UI-Menu-Bar]]
+
