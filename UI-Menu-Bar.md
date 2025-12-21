@@ -69,9 +69,25 @@ All changes are tracked using a modification stack and may be undone, redone, or
 
 - **Boot Sector**
 - **File Allocation Table**
-- **File Properties**
-- **Export File**
-- **Replace File**
+- **File Properties**  
+  Opens the File Properties dialog for the selected file.  
+  When multiple files are selected, a multi-file version of the dialog is shown.
+- **Export File**  
+  Exports the selected entry.  
+  Disabled for:
+  - 0-byte files
+  - Directories
+  - Volume labels  
+
+  When multiple entries are selected, this becomes **Export Selected Files**.
+- **Replace File**  
+  Replaces the selected entry with external data.  
+  Disabled for:
+  - 0-byte files
+  - Directories
+  - Volume labels  
+
+  Disabled entirely when multiple entries are selected.
 - **Import Files**  
   Imports files **into the root directory**, regardless of the currently selected directory.
 - **Undo**
