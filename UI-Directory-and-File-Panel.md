@@ -160,6 +160,6 @@ Indicates only the Archive attribute is set.
 ## See Also
 
 - [[UI Overview|UI-Overview]]
-- [[Image Summary Panel|UI-Summary-Panel]]
+- [[Summary Panel|UI-Summary-Panel]]
 - [[Checksums Panel|UI-Checksums-Panel]]
 
