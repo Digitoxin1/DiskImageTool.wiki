@@ -1,5 +1,7 @@
 # New Disk Image
 
+![New Disk Image Dialog](assets/New-Disk-Image-Dialog.png)
+
 The **New Disk Image** dialog is used to create a new, empty disk image using a
 predefined format and boot sector.
 
@@ -11,12 +13,6 @@ and optionally import files immediately after creation.
 ## How to Open
 
 - Menu: **File → New Image**
-
----
-
-## Screenshot
-
-![New Disk Image Dialog](assets/New-Disk-Image-Dialog.png)
 
 ---
 
