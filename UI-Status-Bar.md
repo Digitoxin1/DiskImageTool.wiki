@@ -1,5 +1,7 @@
 # Status Bar
 
+![Status Bar](assets/Status-Bar.png)
+
 The **Status Bar** displays real-time information about the current workspace, the
 active image, and file selection state.
 
