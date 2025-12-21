@@ -74,6 +74,8 @@ Displays properties for the currently selected file.
 
 - Equivalent to **Edit → File Properties**
 - Disabled when no file is selected
+- Opens the File Properties dialog for the selected entry.
+- When multiple entries are selected, a multi-file version of the dialog is shown.
 
 ---
 
