@@ -98,7 +98,7 @@ This option does not affect the image format or boot sector selection.
 - Only one disk format can be selected at a time
 - Boot sector options depend on the selected disk format
 - The new image becomes the active image after creation
-- No changes are made until **OK** is clicked
+- No changes are made until **Ok** is clicked
 
 ---
 
