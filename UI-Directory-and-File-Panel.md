@@ -148,12 +148,177 @@ Indicates only the Archive attribute is set.
 
 ---
 
+## Context Menus
+
+The **Directory and File View** provides context-sensitive menus that operate on either
+a directory header or individual file entries.
+
+These menus can be opened using the standard context menu action (for example,
+right-click), regardless of input method.
+
+Menu contents and availability adapt based on what is selected.
+
+---
+
+## Directory Header Context Menu
+
+Invoking the context menu on a **directory header** displays options that operate on
+the directory as a whole.
+
+### Available Actions
+
+- **View Directory**  
+  Opens the directory in the hex editor.
+
+- **Import Files**  
+  Opens the Import Files dialog and imports files into the selected directory.
+
+- **New Directory**  
+  Opens the New Directory dialog and creates a new subdirectory under the selected
+  directory.
+
+---
+
+## File Entry Context Menu
+
+Invoking the context menu on a **directory entry** (including files, directories, or volume
+labels) displays actions that operate on the selected item or items.
+
+Menu options are enabled or disabled based on selection type and context.
+
+### File Operations
+
+- **Edit File Properties**  
+  Opens the File Properties dialog for the selected entry.  
+  When multiple entries are selected, a multi-file version of the dialog is shown.
+
+- **Export File**  
+  Exports the selected entry.  
+  Disabled for:
+  - 0-byte files
+  - Directories
+  - Volume labels  
+
+  When multiple entries are selected, this becomes **Export Selected Files**.
+
+- **Replace File**  
+  Replaces the selected entry with external data.  
+  Disabled for:
+  - 0-byte files
+  - Directories
+  - Volume labels  
+
+  Disabled entirely when multiple entries are selected.
+
+---
+
+### Directory Navigation
+
+- **View Root Directory / View Parent Directory**  
+  Opens the containing directory in the hex editor.
+  - **View Root Directory** appears when the selected entry resides in the root directory
+  - **View Parent Directory** appears when the selected entry resides in a subdirectory  
+  Enabled only when all selected entries are in the same directory.
+
+- **View Directory**  
+  Appears only when the selected entry is a directory.  
+  Opens that directory in the hex editor.
+
+---
+
+### File Viewing
+
+- **View File**  
+  Opens the selected entry in the hex editor.  
+  Disabled for:
+  - 0-byte files
+  - Directories
+  - Volume labels
+  - Multi-file selections
+
+- **View File as Text**  
+  Opens the selected entry in the text viewer.  
+  Disabled under the same conditions as *View File*.  
+  The text viewer is **read-only**.
+
+---
+
+### Importing and Directory Creation
+
+- **Import Files**  
+  Opens the Import Files dialog and imports files into the same directory as the
+  selected entry.  
+  Enabled only when all selected entries are in the same directory.
+
+- **Import Files Here**  
+  Opens the Import Files dialog and inserts files immediately before the selected entry.  
+  Disabled for multi-file selections.
+
+- **New Directory**  
+  Opens the New Directory dialog and creates a new subdirectory under the same
+  directory as the selected entry.  
+  Enabled only when all selected entries are in the same directory.
+
+- **New Directory Here**  
+  Creates a new directory immediately before the selected entry.  
+  Disabled for multi-file selections.
+
+---
+
+### Deletion and Removal
+
+- **Delete File**  
+  Marks the file as deleted using DOS-style deletion.
+  The directory entry is retained, but the first character is replaced with `0xE5`.  
+  When multiple files are selected, this becomes **Delete Selected Files**.
+
+- **Remove File**  
+  Completely removes the file from the directory.  
+  If the file has not already been deleted, the Delete File dialog is shown first.  
+  When multiple files are selected, this becomes **Remove Selected Files**.
+
+---
+
+## Multiple Selection Behavior
+
+When multiple files are selected:
+
+- **Edit File Properties** opens a multi-file dialog
+- **Export File** becomes **Export Selected Files**
+- **Replace File** is disabled
+- **View File** and **View File as Text** are disabled
+- **View Root Directory / View Parent Directory** is enabled only if all files are in
+  the same directory
+- **Import Files** is enabled only if all files are in the same directory
+- **Import Files Here** is disabled
+- **New Directory** is enabled only if all files are in the same directory
+- **New Directory Here** is disabled
+- **Delete File** becomes **Delete Selected Files**
+- **Remove File** becomes **Remove Selected Files**
+
+---
+
+## Double-Click Behavior
+
+Double-clicking a file entry automatically determines whether the file contains
+text or binary data:
+
+- Text files are opened in the text viewer
+- Binary files are opened in the hex editor
+
+This behavior applies only to single-file selections.
+
+---
+
 ## Notes
 
 - The file view always reflects the **active image**
 - Modification indicators are informational and do not imply saved changes
 - Presence of additional data or boot sector copies does not imply corruption
 - Column visibility adapts automatically based on filesystem features
+- Context menu behavior is consistent with equivalent Menu Bar and Toolbar actions
+- Availability of options reflects selection type and filesystem state
+- All actions operate on the **active image**
 
 ---
 
