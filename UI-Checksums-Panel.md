@@ -80,5 +80,5 @@ representation level.
 ## See Also
 
 - [[UI Overview|UI-Overview]]
-- [[Image Summary Panel|UI-Summary-Panel]]
+- [[Summary Panel|UI-Summary-Panel]]
 - [[Directory and File Panel|UI-Directory-and-File-Panel]]
