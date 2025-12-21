@@ -91,5 +91,5 @@ Clearing filters restores the full list of loaded images.
 ## See Also
 
 - [[UI Overview|UI-Overview]]
-- [[UI Menu Bar|UI-Menu-Bar]]
-- [[UI Toolbar|UI-Toolbar]]
+- [[Menu Bar|UI-Menu-Bar]]
+- [[Toolbar|UI-Toolbar]]
