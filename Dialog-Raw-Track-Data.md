@@ -1,5 +1,7 @@
 # Raw Track Data
 
+![Raw Track Data Dialog](assets/Raw-Track-Data-Dialog.png)
+
 The **Raw Track Data** dialog provides a read-only hex view of decoded raw track data
 from a bitstream image.
 
