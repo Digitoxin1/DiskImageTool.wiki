@@ -35,5 +35,8 @@
 
 **Flux**
 - [[Flux Configuration|Dialog-Flux-Configuration]]
+- [[Read Disk|Dialog-Flux-Read-Disk]]
+- [[Write Disk|Dialog-Flux-Write-Disk]]
+- [[Convert Flux Image|Dialog-Flux-Convert]]
 
 
