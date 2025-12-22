@@ -32,10 +32,11 @@ Progress and device output are displayed in real time.
 
 ## Drive Selection
 
-Selects the physical drive to write to.
+Selects the physical drive to write to.  
 
-The list is populated from the current flux configuration and reflects available
-drives and drive types.
+Available drives are determined by the Greaseweazle configuration.  
+
+Drive selection is remembered between sessions.
 
 ---
 
