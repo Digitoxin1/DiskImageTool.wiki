@@ -254,11 +254,15 @@ to be replaced with data from an external file.
 - **Import Files**  
   Opens the Import Files dialog and imports files into the same directory as the
   selected entry.  
-  Enabled only when all selected entries are in the same directory.
+  Enabled only when all selected entries are in the same directory.  
+
+  See [[Import Files Dialog|Dialog-Import-Files]]
 
 - **Import Files Here**  
   Opens the Import Files dialog and inserts files immediately before the selected entry.  
-  Disabled for multi-file selections.
+  Disabled for multi-file selections.  
+
+  See [[Import Files Dialog|Dialog-Import-Files]]
 
 - **New Directory**  
   Opens the New Directory dialog and creates a new subdirectory under the same
