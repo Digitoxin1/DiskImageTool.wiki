@@ -28,9 +28,9 @@ remain the same across all views.
 
 ---
 
-## Hex Editor Pane
+## Hex Editor Panel
 
-The hex editor pane displays the raw data for the current view.
+The hex editor panel displays the raw data for the current view.
 
 - Hexadecimal byte values are shown on the left
 - ASCII representation is shown on the right
