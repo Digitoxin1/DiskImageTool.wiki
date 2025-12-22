@@ -1,7 +1,6 @@
 # File Properties
 
-![File Properties Dialog - Single](assets/File-Properties-Single-Dialog.png)
-![File Properties Dialog - Multi](assets/File-Properties-Multiple-Dialog.png)
+![File Properties Dialog](assets/File-Properties-Dialog.png)
 
 The **File Properties** dialog allows you to view and modify metadata associated with
 files stored in a disk image.
