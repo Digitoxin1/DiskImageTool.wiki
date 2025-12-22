@@ -262,9 +262,7 @@ to be replaced with data from an external file.
 
 - **Import Files Here**  
   Opens the Import Files dialog and inserts files immediately before the selected entry.  
-  Disabled for multi-file selections.  
-
-  See [[Import Files Dialog|Dialog-Import-Files]]
+  Disabled for multi-file selections.
 
 - **New Directory**  
   Opens the File Properties dialog and creates a new subdirectory under the same
