@@ -49,7 +49,7 @@ Commands for opening, saving, closing, and exiting disk images.
   Reloads the image from disk while preserving all modifications using the internal modification stack.
 - **New Image**  
   Creates a new disk image using a predefined format and boot sector.  
-  See [[New Disk Image Dialog|Dialog-New-Disk-Image]].
+  See [[New Disk Image Dialog|Dialog-New-Disk-Image]]
 - **Save**
 - **Save As**
 - **Save All**
@@ -71,8 +71,12 @@ All changes are tracked using a modification stack and may be undone, redone, or
   Opens the Boot Sector dialog, allowing inspection and modification of the boot record,
 BIOS Parameter Block (BPB), extended boot fields, and bootstrap code for the active
 image.  
-  See [[Boot Sector Dialog|Dialog-Edit-Boot-Sector]].
-- **File Allocation Table**
+  See [[Boot Sector Dialog|Dialog-Edit-Boot-Sector]]
+- **File Allocation Table**  
+  Opens the File Allocation Table dialog, providing a visual and tabular view of cluster
+allocation and allowing inspection and controlled editing of FAT entries for the
+active image.  
+  See [[File Allocation Table Dialog|Dialog-Edit-FAT]]
 - **File Properties**  
   Opens the File Properties dialog for the selected file.  
   When multiple files are selected, a multi-file version of the dialog is shown.
