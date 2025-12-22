@@ -167,8 +167,7 @@ These options correspond to Greaseweazle read parameters:
 
 ## Track Grid
 
-The track grid displays a numeric map of all tracks for each disk side and is the same
-control used in the Erase Disk dialog.
+The track grid displays a numeric map of all tracks for each disk side.
 
 - A separate grid is shown for **Side 0** and **Side 1**
 - The grid uses a **base-10 layout**:
