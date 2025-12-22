@@ -151,11 +151,16 @@ The grid reflects both processed data and real-time conversion progress.
 During processing, the track grid uses color coding to indicate activity and
 results for each track:
 
-- **Light Blue** — Track is currently being read
-- **Light Green** — Track was processed successfully
-- **Red** — Warnings/Errors during track processing
-- **Gray** — Track is out of range for the selected format
+- **Light Blue** - Track is currently being read
+- **Light Green** - Track was processed successfully
+- **Red** - Warnings/Errors during track processing
+- **Gray** - Track is out of range for the selected format
 
+Kryoflux specific:
+
+- **Yellow** - Track as processed successfully, but with **Flags**
+- **Orange** - **Mismatch** status
+- **Light Gray** - Unformatted
 ---
 
 ### Cell Indicators
@@ -163,8 +168,12 @@ results for each track:
 In addition to color coding, grid cells may display indicators reflecting the current
 state or outcome:
 
-- **R** — Track is currently being read
-- **Bad sector count** — Number of bad sectors detected on the track
+- **R** - Track is currently being read
+- **Bad sector count** - Number of bad sectors detected on the track
+
+Kryoflux specific:
+
+-  **Flags** - If a track has a single flag is will be displayed, otherwise +n where n is the number of flags.
 
 ---
 
@@ -179,16 +188,19 @@ The tooltip will always display the following:
 
 Additional details appear when applicable:
 
-- **Sectors: nn bad** — Displayed if bad sectors were detected
-- **Bad Sector Ids** — Lists affected sector IDs grouped into ranges  
+- **Sectors: nn bad** - Displayed if bad sectors were detected
+- **Bad Sector Ids** - Lists affected sector IDs grouped into ranges  
   (for example: `1–2, 4–5, 9`)
-- **Unexpected Sectors** — Listed individually in the format:  
+- **Unexpected Sectors** - Listed individually in the format:  
   `C:n H:n R:n N:n (nnnn)`  
   Where:
-  - **C** — Cylinder
-  - **H** — Head
-  - **R** — Sector ID
-  - **N** — Size ID
+  - **C** - Cylinder
+  - **H** - Head
+  - **R** - Sector ID
+  - **N** - Size ID
+- **Status** - Kryoflux status
+- **Flags** - Kryoflux flags listed individually in the format:  
+  `Flag: Description`
 
 ---
 
