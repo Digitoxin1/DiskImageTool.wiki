@@ -103,10 +103,7 @@ to be replaced with data from an external file.
 
   See [[Replace File Dialog|Dialog-Replace-File]]
 - **Import Files**  
-  Opens the Import Files dialog, allowing external files to be added to the active disk
-image with control over filenames, timestamps, and filesystem options. 
- 
-  Files will be imported **into the root directory**, regardless of the currently selected directory.  
+  Opens the Import Files dialog and imports files **into the root directory**.
 
   See [[Import Files Dialog|Dialog-Import-Files]]
 - **Undo**
