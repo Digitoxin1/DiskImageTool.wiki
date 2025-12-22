@@ -133,7 +133,7 @@ properties through the File Properties dialog.
 
 ## Buttons
 
-### Add/Update
+### Add / Update
 
 - Applies all staged changes to the selected file or files
 - Marks the image as modified
