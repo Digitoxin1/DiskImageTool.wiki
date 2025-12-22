@@ -3,7 +3,7 @@
 ![File Properties Dialog](assets/File-Properties-Dialog.png)
 
 The **File Properties** dialog allows you to view and modify metadata associated with
-files stored in a disk image.
+directory entries stored in a disk image.
 
 Depending on the current selection, the dialog operates in either **single-file** or
 **multi-file** mode. In both cases, changes are staged and are not applied until
