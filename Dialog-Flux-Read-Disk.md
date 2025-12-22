@@ -249,7 +249,7 @@ When using **Flux Image Set**:
   image format
 
 - **Save Log Checkbox**  
-  When enabled, the console output is automatically saved alongside the flux image
+  When checked, the console output is automatically saved alongside the flux image
   set when it is saved.
 
 ---
