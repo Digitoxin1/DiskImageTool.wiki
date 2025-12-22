@@ -250,7 +250,9 @@ When using **Flux Image Set**:
 
 - **Save Log Checkbox**  
   When checked, the console output is automatically saved alongside the flux image
-  set when it is saved.
+  set when it is saved. 
+
+  The checkbox state is remembered between sessions.
 
 ---
 
