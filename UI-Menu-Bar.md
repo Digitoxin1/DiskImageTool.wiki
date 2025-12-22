@@ -83,6 +83,7 @@ timestamps, and attributes for the currently selected file or files.
   See [[File Properties Dialog|Dialog-Edit-File-Properties]]
 - **Export File**  
   Exports the selected entry.  
+
   Disabled for:
   - 0-byte files
   - Directories
@@ -90,13 +91,17 @@ timestamps, and attributes for the currently selected file or files.
 
   When multiple entries are selected, this becomes **Export Selected Files**.
 - **Replace File**  
-  Replaces the selected entry with external data.  
+  Opens the Replace File dialog, allowing the contents of an existing file in the image
+to be replaced with data from an external file.   
+
   Disabled for:
   - 0-byte files
   - Directories
   - Volume labels  
 
-  Disabled entirely when multiple entries are selected.
+  Disabled entirely when multiple entries are selected.  
+
+  See [[Replace File Dialog|Dialog-Replace-File]]
 - **Import Files**  
   Imports files **into the root directory**, regardless of the currently selected directory.
 - **Undo**
