@@ -1,5 +1,7 @@
 # Clean Drive
 
+![Clean Drive Dialog](assets/Flux-Clean-Dialog.png)
+
 The **Clean Drive** dialog runs the Greaseweazle `clean` command to perform a
 low-level cleaning operation on the selected floppy drive.
 
