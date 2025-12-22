@@ -181,6 +181,55 @@ The grid provides visual feedback during reads and supports selective re-reading
 
 ---
 
+### Grid Color Coding
+
+During a read operation, the track grid uses color coding to indicate activity and
+results for each track:
+
+- **Light Blue** — Track is currently being read
+- **Yellow** — Track is being retried
+- **Light Green** — Track was read successfully
+- **Red** — Track read failed
+- **Yellow (Unexpected Sectors)** — Track contains unexpected sectors
+- **Gray** — Track is out of range for the selected format
+
+---
+
+### Cell Indicators
+
+In addition to color coding, grid cells may display indicators reflecting the current
+state or outcome:
+
+- **R** — Track is currently being read
+- **Retry count** — Number of retries that have occurred
+- **Bad sector count** — Number of bad sectors detected on the track
+
+---
+
+### Track Tooltips
+
+Hovering over a track cell displays additional information.
+
+The tooltip will always display the track identifier:
+
+- **Track nn.n**
+
+Additional details appear when applicable:
+
+- **Retries: nn** — Displayed if retries occurred
+- **Sectors: nn bad** — Displayed if bad sectors were detected
+- **Bad Sector Ids** — Lists affected sector IDs grouped into ranges  
+  (for example: `1–2, 4–5, 9`)
+- **Unexpected Sectors** — Listed individually in the format:  
+  `C:n H:n R:n N:n (nnnn)`  
+  Where:
+  - **C** — Cylinder
+  - **H** — Head
+  - **R** — Sector ID
+  - **N** — Size ID
+
+---
+
 ### Select Tracks
 
 After a disk has been read once, **Select Tracks** becomes available.
