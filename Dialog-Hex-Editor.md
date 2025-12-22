@@ -32,7 +32,7 @@ The hex editor pane displays the raw data for the current view.
 
 - Hexadecimal byte values are shown on the left
 - ASCII representation is shown on the right
-- Visual markers indicate track, side, and sector boundaries where applicable
+- Visual markers indicate track, side, and sector id boundaries where applicable
 
 All hex views use the same editor and support the same editing operations.
 
