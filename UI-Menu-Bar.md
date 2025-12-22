@@ -279,7 +279,9 @@ Application-wide configuration settings.
 - **Language**  
   Language packs are selected via checkboxes with radio-button behavior.  
   Changes take effect **after restarting DiskImageTool**.
-- **Flux Configuration**
+- **Flux Configuration**  
+
+  See [[Flux Configuration Dialog|Dialog-Flux-Configuration]]
 
 ---
 
