@@ -24,6 +24,7 @@
 - [[Edit Boot Sector|Dialog-Edit-Boot-Sector]]
 - [[Edit File Allocation Table|Dialog-Edit-FAT]]
 - [[Edit File Properties|Dialog-Edit-File-Properties]]
+- [[Flux Configuration|Dialog-Flux-Configuration]]
 - [[Hex Editor|Dialog-Hex-Editor]]
 - [[Import Files|Dialog-Import-Files]]
 - [[New Disk Image|Dialog-New-Disk-Image]]
