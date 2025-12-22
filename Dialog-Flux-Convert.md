@@ -174,9 +174,8 @@ flux image set to be processed again with different settings.
 
 ### Discard
 
-Discards the currently processed image and resets the dialog state.
-
-The loaded flux image set remains open and ready for another conversion.
+Discards the currently processed image and clears the currently loaded flux image set.
+You can then open a different flux image set for conversion.
 
 ---
 
