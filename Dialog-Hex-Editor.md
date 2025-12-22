@@ -151,7 +151,7 @@ The hex editor pane displays:
 
 - Hexadecimal byte values on the left
 - ASCII representation on the right
-- Navigation hints indicating track, side, and sector boundaries
+- Navigation hints indicating track, side, and sector id boundaries
 
 All hex views share the same editor and editing behavior.
 
