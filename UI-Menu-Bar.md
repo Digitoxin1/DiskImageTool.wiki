@@ -241,10 +241,17 @@ The Flux menu appears **only after flux hardware is configured** in Options.
 
 #### Greaseweazle Submenu
 
-- **Erase Disk**
-- **Clean Drive**
-- **Device Info**
-- **Report Bandwidth**
+- **Erase Disk**  
+  Runs the `gw.exe erase` action.
+- **Clean Drive**  
+  Runs the `gw.exe clean` action.  
+  Clean a drive in a zig-zag pattern using a cleaning disk.
+- **Device Info**  
+  Runs the `gw.exe info` action and displays results in the text viewer.  
+  Display information about the Greaseweazle setup.
+- **Report Bandwidth**  
+  Runs the `gw.exe bandwidth` action and displays results in the text viewer.  
+  Report the available USB bandwidth for the Greaseweazle device.
 
 ---
 
