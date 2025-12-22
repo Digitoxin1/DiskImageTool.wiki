@@ -174,8 +174,10 @@ the directory as a whole.
   Opens the Import Files dialog and imports files into the selected directory.
 
 - **New Directory**  
-  Opens the New Directory dialog and creates a new subdirectory under the selected
+  Opens the File Properties dialog and creates a new subdirectory under the selected
   directory.
+
+  See [[File Properties Dialog|Dialog-Edit-File-Properties]]
 
 ---
 
@@ -265,9 +267,11 @@ to be replaced with data from an external file.
   See [[Import Files Dialog|Dialog-Import-Files]]
 
 - **New Directory**  
-  Opens the New Directory dialog and creates a new subdirectory under the same
+  Opens the File Properties dialog and creates a new subdirectory under the same
   directory as the selected entry.  
-  Enabled only when all selected entries are in the same directory.
+  Enabled only when all selected entries are in the same directory.  
+
+  See [[File Properties Dialog|Dialog-Edit-File-Properties]]
 
 - **New Directory Here**  
   Creates a new directory immediately before the selected entry.  
