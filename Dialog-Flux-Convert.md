@@ -150,12 +150,16 @@ The grid reflects both processed data and real-time conversion progress.
 
 ### Preview
 
-Processes only the initial portion of the flux data and displays a preview of the
-converted image.
+Processes the first track and displays a preview of the disk contents.
 
-Preview behavior matches the **Read Disk** dialog:
-- Summary panel
-- Root directory view
+- Before a full process, preview shows:
+  - Summary panel
+  - Root directory only
+
+- After a full process, preview shows:
+  - Summary panel
+  - Checksums panel
+  - Complete file listing
 
 ---
 
