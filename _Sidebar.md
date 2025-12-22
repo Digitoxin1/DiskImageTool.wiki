@@ -20,15 +20,20 @@
 
 ### Dialogs
 
-- [[Delete File|Dialog-Delete-File]]
+**Disk Images**
+- [[New Disk Image|Dialog-New-Disk-Image]]
 - [[Edit Boot Sector|Dialog-Edit-Boot-Sector]]
 - [[Edit File Allocation Table|Dialog-Edit-FAT]]
-- [[Edit File Properties|Dialog-Edit-File-Properties]]
-- [[Flux Configuration|Dialog-Flux-Configuration]]
 - [[Hex Editor|Dialog-Hex-Editor]]
-- [[Import Files|Dialog-Import-Files]]
-- [[New Disk Image|Dialog-New-Disk-Image]]
 - [[Raw Track Data|Dialog-Raw-Track-Data]]
+
+**Files and Directories**
+- [[Edit File Properties|Dialog-Edit-File-Properties]]
+- [[Import Files|Dialog-Import-Files]]
 - [[Replace File|Dialog-Replace-File]]
+- [[Delete File|Dialog-Delete-File]]
+
+**Flux**
+- [[Flux Configuration|Dialog-Flux-Configuration]]
 
 
