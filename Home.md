@@ -1,6 +1,6 @@
-# DiskImageTool Documentation
+# DiskImageTool Wiki
 
-Welcome to the DiskImageTool documentation.
+Welcome to the DiskImageTool Wiki.
 
 This wiki describes the **user interface, dialogs, and workflows** of DiskImageTool.
 It is intended for users who already understand disk imaging concepts and want
