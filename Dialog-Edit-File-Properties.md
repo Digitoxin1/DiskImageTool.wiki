@@ -116,9 +116,24 @@ A summary at the top of the dialog indicates how many files are affected.
 File names are not editable in multi-file mode.
 
 ---
+
+## New Directory
+
+The **New Directory** dialog uses the same interface as the File Properties dialog.
+
+When creating a new directory:
+
+- The dialog operates in **single-file mode**
+- Changes apply to the newly created directory entry
+
+All behavior, validation, and update handling is identical to editing directory
+properties through the File Properties dialog.
+
+---
+
 ## Buttons
 
-### Update
+### Add/Update
 
 - Applies all staged changes to the selected file or files
 - Marks the image as modified
