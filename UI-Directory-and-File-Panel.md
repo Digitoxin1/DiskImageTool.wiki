@@ -284,7 +284,7 @@ to be replaced with data from an external file.
   The directory entry is retained, but the first character is replaced with `0xE5`.  
   When multiple files are selected, this becomes **Delete Selected Files**.  
 
-  See [[Delete File|Dialog-Delete-File]]
+  See [[Delete File Dialog|Dialog-Delete-File]]
 
 - **Remove File**  
   Completely removes the file from the directory.  
