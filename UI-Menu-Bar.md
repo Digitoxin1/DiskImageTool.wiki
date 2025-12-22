@@ -78,8 +78,9 @@ allocation and allowing inspection and controlled editing of FAT entries for the
 active image.  
   See [[File Allocation Table Dialog|Dialog-Edit-FAT]]
 - **File Properties**  
-  Opens the File Properties dialog for the selected file.  
-  When multiple files are selected, a multi-file version of the dialog is shown.
+  Opens the File Properties dialog, allowing you to view and modify file metadata,
+timestamps, and attributes for the currently selected file or files.  
+  See [[File Properties Dialog|Dialog-Edit-File-Properties]]
 - **Export File**  
   Exports the selected entry.  
   Disabled for:
