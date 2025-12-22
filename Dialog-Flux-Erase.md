@@ -66,8 +66,6 @@ For example, the cell at row `10` and column `2` represents **Track 12**.
 This layout allows a large range of track numbers to be displayed clearly while making
 individual tracks easy to locate, select, and monitor.
 
-The grid serves two purposes:
-
 ### Track Selection
 
 When **Select Tracks** is enabled, the grid allows manual selection of which tracks are
