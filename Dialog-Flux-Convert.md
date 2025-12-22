@@ -152,9 +152,8 @@ During processing, the track grid uses color coding to indicate activity and
 results for each track:
 
 - **Light Blue** — Track is currently being read
-- **Light Green** — Track was read successfully
-- **Red** — Track read failed
-- **Yellow (Unexpected Sectors)** — Track contains unexpected sectors
+- **Light Green** — Track was processed successfully
+- **Red** — Track processing failed
 - **Gray** — Track is out of range for the selected format
 
 ---
