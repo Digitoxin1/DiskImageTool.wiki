@@ -2,6 +2,21 @@
 
 ![Edit Boot Sector Dialog](assets/Boot-Sector-Dialog.png)
 
+The **Boot Sector** dialog allows inspection and modification of the boot record for
+the active image.
+
+It provides structured access to the BIOS Parameter Block (BPB), extended boot
+parameters, and the bootstrap code, making it possible to review or adjust disk
+layout information and boot-related metadata in a controlled way.
+
+--- 
+
+## How to Open
+
+- Menu: **Edit → Boot Sector**
+
+---
+
 ## Boot Record
 
 The **Boot Record** section contains the fields that define disk layout, filesystem
