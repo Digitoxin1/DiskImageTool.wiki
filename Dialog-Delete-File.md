@@ -13,9 +13,8 @@ This dialog follows DOS-style deletion semantics.
 
 The Delete File dialog can be opened from:
 
-- **File Panel context menu → Delete File**
-- **Menu Bar → Edit → Delete File**
 - **Toolbar → Delete File**
+- **Toolbar → Remove File** (If not deleted first)
 
 It may also appear when deleting multiple selected files.
 
