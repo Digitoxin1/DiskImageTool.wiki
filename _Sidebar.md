@@ -38,5 +38,7 @@
 - [[Read Disk|Dialog-Flux-Read-Disk]]
 - [[Write Disk|Dialog-Flux-Write-Disk]]
 - [[Convert Flux Image|Dialog-Flux-Convert]]
+- [[Erase Disk|Dialog-Flux-Erase]]
+- [[Clean Drive|Dialog-Flux-Clean]]
 
 
