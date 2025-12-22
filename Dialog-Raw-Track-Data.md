@@ -108,34 +108,49 @@ All values shown in this dialog are **read-only**.
 
 ## Toolbar
 
-Unless otherwise noted, toolbar actions behave the same as those in the Hex Editor.
+The toolbar provides controls for copying, searching, selecting, and navigating raw
+track data.
 
 ---
 
 ### Clipboard Operations
 
-- **Copy Text**
-- **Copy Hex**
-- **Copy Hex Formatted**
+- **Copy Text**  
+  Copies the selected ASCII text.
+
+- **Copy Hex**  
+  Copies the selected bytes as raw hexadecimal.
+
+- **Copy Hex Formatted**  
+  Copies the selected bytes as formatted hexadecimal, with spaces between bytes and
+  16 bytes per line.
 
 ---
 
 ### Search
 
-- **Find**
-- **Find Next**
+- **Find**  
+  Searches for specified text or hexadecimal data.
+
+- **Find Next**  
+  Finds the next occurrence of the previous search.
 
 ---
 
 ### Selection Tools
 
-- **Select All**
+- **Select All**  
+  Selects all bytes in the current view.
+
 - **Select Region**  
   Selects the region under the cursor (for example, GAPs, address marks, data areas,
   or checksums).
 
-- **Select Sector**
-- **Select Data**
+- **Select Sector**  
+  Selects the entire sector under the cursor.
+
+- **Select Data**  
+  Selects the data region for the sector under the cursor.
 
 ---
 
@@ -144,8 +159,15 @@ Unless otherwise noted, toolbar actions behave the same as those in the Hex Edit
 - **Encoding**  
   Displays the encoding used for the current track (for example, MFM, FM, or Other).
 
-- **GAP 4A**
-- **GAP 1**
+- **GAP 4A**  
+  Displays the length of the initial gap at the start of the track.  
+  This gap precedes the first index or sector information and is typically used for
+  synchronization and padding.
+
+- **GAP 1**  
+  Displays the length of the gap between the index region and the first sector header
+  on the track.  
+  This gap separates structural track information from sector data.
 
 - **Bit Offset**  
   Displays or allows adjustment of the bit offset required to align decoded data to
@@ -175,17 +197,39 @@ The context menu mirrors toolbar functionality:
 ## Status Bar
 
 The status bar displays real-time information for the current cursor position or
-selection:
+selection within the track.
 
-- **Offset (h)**
-- **Length (h)**
-- **Track**
-- **Side**
-- **Sector Id**
-- **Size**
-- **Checksum**
-- **Bits**
-- **Bytes**
+These values update automatically as you move the cursor or change the selection.
+
+- **Offset (h)**  
+  The hexadecimal offset of the cursor, or the start of the current selection.
+
+- **Length (h)**  
+  The length of the selected region.  
+  Displayed in hexadecimal, with the decimal value shown in parentheses.
+
+- **Track**  
+  The track value read from the sector ID area under the cursor.  
+  This may differ from the currently selected track if the ID area specifies a
+  different track number.
+
+- **Side**  
+  The side value read from the sector ID area under the cursor.
+
+- **Sector Id**  
+  The sector ID under the cursor, as defined in the sector header.
+
+- **Size**  
+  The size of the sector in bytes.
+
+- **Checksum**  
+  The data checksum status for the current sector (**Valid** or **Invalid**).
+
+- **Bits**  
+  The total number of bits in the track.
+
+- **Bytes**  
+  The total number of bytes in the track, based on decoded data.
 
 ---
 
@@ -203,12 +247,3 @@ selection:
 - Available only for bitstream images
 - Displays decoded track data, not filesystem structures
 - Intended for advanced inspection and analysis
-
----
-
-## See Also
-
-- [[Hex Editor|UI-Hex-Editor]]
-- [[File Allocation Table Dialog|Dialog-File-Allocation-Table]]
-- [[Boot Sector Dialog|Dialog-Boot-Sector]]
-- [[Reports – Modifications|Dialog-Reports-Modifications]]
