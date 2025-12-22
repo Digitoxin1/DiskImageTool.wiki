@@ -282,7 +282,15 @@ The status bar displays live status information during disk reads:
   Indicates the track and side currently being read
 
 - **Action**  
-  Displays the current operation (for example, Reading)
+  Displays the current operation (Reading, Retrying, Failed, Complete, Aborted, Error)
+
+- **Total Bad Sectors**  
+  Displays the total number of bad sectors detected during the read operation.
+  This item appears only when one or more bad sectors are found.
+
+- **Total Unexpected Sectors**  
+  Displays the total number of unexpected sectors detected during the read operation.
+  This item appears only when one or more unexpected sectors are found.
 
 ---
 
