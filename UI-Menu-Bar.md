@@ -240,7 +240,7 @@ The Flux menu appears **only after flux hardware is configured** in Options.
   No flux image set is created.  
   See [[Write Disk Dialog|Dialog-Flux-Write]]
 - **Convert Flux Image**  
-  See See [[Convert Image Dialog|Dialog-Flux-Convert]]
+  See [[Convert Image Dialog|Dialog-Flux-Convert]]
 
 #### Greaseweazle Submenu
 
