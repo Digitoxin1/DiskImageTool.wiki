@@ -110,7 +110,9 @@ The **Root Folder** field specifies where flux image sets are stored.
 
 Selects the physical drive to read from.
 
-Available drives are determined by the Greaseweazle configuration.
+Available drives are determined by the Greaseweazle configuration.  
+
+Drive selection is remembered between sessions.
 
 ---
 
