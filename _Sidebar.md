@@ -20,13 +20,14 @@
 
 ### Dialogs
 
-- [[New Disk Image|Dialog-New-Disk-Image]]
+- [[Delete File|Dialog-Delete-File]]
 - [[Edit Boot Sector|Dialog-Edit-Boot-Sector]]
 - [[Edit File Allocation Table|Dialog-Edit-FAT]]
 - [[Edit File Properties|Dialog-Edit-File-Properties]]
-- [[Replace File|Dialog-Replace-File]]
-- [[Import Files|Dialog-Import-Files]]
 - [[Hex Editor|Dialog-Hex-Editor]]
+- [[Import Files|Dialog-Import-Files]]
+- [[New Disk Image|Dialog-New-Disk-Image]]
 - [[Raw Track Data|Dialog-Raw-Track-Data]]
+- [[Replace File|Dialog-Replace-File]]
 
 
