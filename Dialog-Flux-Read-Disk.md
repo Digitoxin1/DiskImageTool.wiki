@@ -87,7 +87,7 @@ In this mode:
 An extension selector appears next to the name field.
 
 - For **Basic Sector Images**, available extensions depend on the selected format  
-  The chosen extension is saved and restored between sessions.
+  The selected extension is remembered between sessions.
 
 - For **HxC HFE Image**, the extension is fixed to `.hfe`
 
