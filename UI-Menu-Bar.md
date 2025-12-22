@@ -157,7 +157,11 @@ See [[Hex Editor|Dialog-Hex-Editor]]
 - **Bad Sectors** *(if applicable)*
 - **Lost Clusters** *(if applicable)*
 - **Overdump Data** *(if applicable)*
-- **Raw Track Data** *(bitstream images only; read-only)*
+- **Raw Track Data**  
+  Opens a read-only hex view of decoded raw track data for bitstream images, allowing
+inspection of individual tracks, sector structure, gaps, and low-level formatting
+details.  
+See [[Raw Track Data Dialog|Dialog-Raw-Track-Data]]
 - **Entire Disk**
 
 ---
