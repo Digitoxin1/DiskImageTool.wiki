@@ -163,6 +163,8 @@ bootstrap code and any remaining data not shown above.
 
 This view is presented in both hexadecimal and ASCII form.
 
+---
+
 ### What You Can Do Here
 
 - Inspect the actual boot loader and embedded boot sector data
