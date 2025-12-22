@@ -189,8 +189,9 @@ Menu options are enabled or disabled based on selection type and context.
 ### File Operations
 
 - **Edit File Properties**  
-  Opens the File Properties dialog for the selected entry.  
-  When multiple entries are selected, a multi-file version of the dialog is shown.
+  Opens the File Properties dialog, allowing you to view and modify file metadata,
+timestamps, and attributes for the currently selected file or files.  
+  See [[File Properties Dialog|Dialog-Edit-File-Properties]]
 
 - **Export File**  
   Exports the selected entry.  
