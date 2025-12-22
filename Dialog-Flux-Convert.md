@@ -308,11 +308,3 @@ The status bar displays live status information during disk reads:
 - Auto Save Log, Output Type, Device, and Source selections are remembered between
   sessions
 - Auto Save Log and Output Type are stored separately per device
-
----
-
-## See Also
-
-- [[Read Disk Dialog|Dialog-Read-Disk]]
-- [[Write Disk Dialog|Dialog-Write-Disk]]
-- [[Flux Configuration|Dialog-Flux-Configuration]]
