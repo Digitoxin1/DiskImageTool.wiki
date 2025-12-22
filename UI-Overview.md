@@ -29,7 +29,10 @@ The main window is divided into several functional areas:
    **active image**.  
    The contents of the list reflect the current filter state.  
 
-   See [[Image Selection Dropdown|UI-Image-Selection-Dropdown]] for details.
+   See [[Image Selection Dropdown|UI-Image-Selection-Dropdown]] for details.  
+
+  Images can be opened using **File → Open**, or by dragging and dropping
+supported image files directly onto the application window.
 
 4. **Summary and Checksums Panels**  
    Displays identification, structural details, and verification data for the
