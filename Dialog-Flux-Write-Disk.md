@@ -1,5 +1,7 @@
 # Write Disk
 
+![Write Disk Dialog](assets/Flux-Write-Dialog.png)
+
 The **Write Disk** dialog writes the currently loaded image to a physical floppy disk
 using a configured flux device.
 
@@ -179,12 +181,3 @@ The status bar displays live information during the write process:
 - Write Disk operates only on the currently loaded image
 - No flux image set is created during a write
 - Partial writes are supported when **Select Tracks** is enabled
-
----
-
-## See Also
-
-- [[Read Disk Dialog|Dialog-Read-Disk]]
-- [[Flux Configuration|Dialog-Flux-Configuration]]
-- [[Erase Disk Dialog|Dialog-Erase-Disk]]
-- [[Clean Drive Dialog|Dialog-Clean-Drive]]
