@@ -29,7 +29,7 @@ Changes take effect after clicking **Update**.
 
 ## General
 
-<img src="Images/FluxConfiguration/flux-general.png" style="max-width:900px;">
+![General Flux Configuration Dialog](assets/Flux-Configuration-General-Dialog.png)
 
 The **General** tab controls default behavior for flux image conversion.
 
@@ -50,7 +50,7 @@ Determines where converted images are saved when converting from a flux image se
 
 ## Greaseweazle
 
-<img src="Images/FluxConfiguration/flux-greaseweazle.png" style="max-width:900px;">
+![Greaseweazle Flux Configuration Dialog](assets/Flux-Configuration-Greaseweazle-Dialog.png)
 
 The **Greaseweazle** tab configures communication with Greaseweazle hardware and
 associated host tools.
@@ -147,7 +147,7 @@ This includes details such as:
 
 ## KryoFlux
 
-<img src="Images/FluxConfiguration/flux-kryoflux.png" style="max-width:900px;">
+![Kryoflux Flux Configuration Dialog](assets/Flux-Configuration-Kryoflux-Dialog.png)
 
 The **KryoFlux** tab configures integration with KryoFlux hardware and host tools.
 
