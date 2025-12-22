@@ -101,7 +101,7 @@ During a write operation, the grid uses color coding to indicate status:
 - **Orange** — Track is currently being written
 - **Purple** — Track is currently being erased
 - **Yellow** — Track is being retried
-- **Green** — Track was written successfully
+- **Light Green** — Track was written successfully
 - **Red** — Track write failed
 - **Gray** — Track is out of range for the selected format
 
@@ -115,6 +115,23 @@ Grid cells may display additional information:
 - **E** — Track is currently being erased
 - **Retry count** — Number of retries attempted
 - **Error count** — Number of sectors that failed to write
+
+---
+
+### Track Tooltips
+
+Hovering over a track cell displays additional information.
+
+The tooltip will always display the track identifier:
+
+- **Track nn.n**
+
+Additional details appear when applicable:
+
+- **Retries: nn** — Displayed if retries occurred
+- **Sectors: nn bad** — Displayed if bad sectors were detected
+- **Bad Sector Ids** — Lists affected sector IDs grouped into ranges  
+  (for example: `1–2, 4–5, 9`)
 
 ---
 
@@ -156,10 +173,18 @@ This output reflects the underlying device commands and progress messages.
 
 The status bar displays live information during the write process:
 
-- **Track nn Side n** — Track and side currently being written
-- **Action** — Current operation (for example, Writing)
-- **Total Bad Sectors** — Appears if write errors occur
-- **Total Unexpected Sectors** — Appears if unexpected sectors are encountered
+- **Track nn Side n**  
+  Indicates the track and side currently being written to
+
+- **Action**  
+  Displays the current operation (Writing, Erasing, Retrying, Failed, Complete, Aborted, Error)
+
+- **Total Bad Sectors**  
+  Displays the total number of bad sectors detected during the write operation.
+  This item appears only when one or more bad sectors are found.
+
+- **Mode**
+  Displays the current write mode (Bitstream Image, Sector Image)
 
 ---
 
