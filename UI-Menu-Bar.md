@@ -233,19 +233,24 @@ The Flux menu appears **only after flux hardware is configured** in Options.
   - A Basic Sector Image
   - A Supported Bitstream Image
   - A Flux Image Set  
-  Optional conversion from a flux image set is triggered explicitly by the user.
+  Optional conversion from a flux image set is triggered explicitly by the user.  
+  See [[Read Disk Dialog|Dialog-Flux-Read]]
 - **Write Disk**  
   Writes the **currently active workspace image** directly to disk using flux hardware.  
-  No flux image set is created.
-- **Convert Flux Image**
+  No flux image set is created.  
+  See [[Write Disk Dialog|Dialog-Flux-Write]]
+- **Convert Flux Image**  
+  See See [[Convert Image Dialog|Dialog-Flux-Convert]]
 
 #### Greaseweazle Submenu
 
 - **Erase Disk**  
-  Runs the `gw.exe erase` action.
+  Runs the `gw.exe erase` action.  
+  See [[Erase Disk Dialog|Dialog-Flux-Erase]]
 - **Clean Drive**  
   Runs the `gw.exe clean` action.  
-  Clean a drive in a zig-zag pattern using a cleaning disk.
+  Clean a drive in a zig-zag pattern using a cleaning disk.  
+  See [[Clean Drive Dialog|Dialog-Flux-Clean]]
 - **Device Info**  
   Runs the `gw.exe info` action and displays results in the text viewer.  
   Display information about the Greaseweazle setup.
