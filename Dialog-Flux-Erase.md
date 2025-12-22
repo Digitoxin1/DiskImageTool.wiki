@@ -1,5 +1,7 @@
 # Erase Disk
 
+![Erase Disk Dialog](assets/Flux-Erase-Dialog.png)
+
 The **Erase Disk** dialog runs the Greaseweazle `erase` command to erase data from the
 disk currently in the selected drive.
 
