@@ -52,11 +52,19 @@ feedback during the erase process.
 
 ## Track Grid
 
-The track grid is always visible and represents the physical layout of the disk.
+The track grid is always visible and provides a compact, numeric view of all tracks on
+the disk for each side.
 
-- A separate grid is shown for each disk side (**Side 0** and **Side 1**)
-- Rows correspond to track numbers
-- Columns represent track groupings
+- A separate grid is shown for **Side 0** and **Side 1**
+- The grid uses a **base-10 layout**
+  - Rows represent the tens digit of the track number
+  - Columns represent the ones digit
+- Each cell therefore corresponds to a single physical track
+
+For example, the cell at row `10` and column `2` represents **Track 12**.
+
+This layout allows a large range of track numbers to be displayed clearly while making
+individual tracks easy to locate, select, and monitor.
 
 The grid serves two purposes:
 
