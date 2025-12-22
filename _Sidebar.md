@@ -27,5 +27,6 @@
 - [[Replace File|Dialog-Replace-File]]
 - [[Import Files|Dialog-Import-Files]]
 - [[Hex Editor|Dialog-Hex-Editor]]
+- [[Raw Track Data|Dialog-Raw-Track-Data]]
 
 
