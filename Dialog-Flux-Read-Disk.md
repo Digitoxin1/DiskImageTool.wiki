@@ -102,7 +102,7 @@ The **Root Folder** field specifies where flux image sets are stored.
 - Enabled only for **Flux Image Set**
 - Read-only; selected via the **Browse** button
 - Clicking an empty field also opens the folder selection dialog
-- The selected folder is saved and restored between sessions
+- The selected folder is remembered between sessions
 
 ---
 
