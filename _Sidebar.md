@@ -26,5 +26,6 @@
 - [[Edit File Properties|Dialog-Edit-File-Properties]]
 - [[Replace File|Dialog-Replace-File]]
 - [[Import Files|Dialog-Import-Files]]
+- [[Hex Editor|Dialog-Hex-Editor]]
 
 
