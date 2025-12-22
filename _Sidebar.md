@@ -22,5 +22,6 @@
 
 - [[New Disk Image Dialog|Dialog-New-Disk-Image]]
 - [[Edit Boot Sector Dialog|Dialog-Edit-Boot-Sector]]
+- [[Edit File Allocation Table Dialog|Dialog-Edit-FAT]]
 
 
