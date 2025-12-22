@@ -188,8 +188,8 @@ results for each track:
 
 - **Light Blue** — Track is currently being read
 - **Yellow** — Track is being retried
-- **Light Green** — Track was processed successfully
-- **Red** — Track processing failed
+- **Light Green** — Track was read successfully
+- **Red** — Track read failed
 - **Yellow (Unexpected Sectors)** — Track contains unexpected sectors
 - **Gray** — Track is out of range for the selected format
 
