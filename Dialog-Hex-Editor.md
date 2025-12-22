@@ -1,5 +1,7 @@
 # Hex Editor
 
+![Hex Editor Dialog](assets/Hex-Editor-Dialog.png)
+
 DiskImageTool uses a single, shared hex editor for all hex-based views. Different menu
 options open the editor with a different **scope**, but the editor itself, its tools,
 and its behavior remain consistent.
