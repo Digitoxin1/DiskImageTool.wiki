@@ -2,7 +2,70 @@
 
 DiskImageTool uses a single, shared hex editor for all hex-based views. Different menu
 options open the editor with a different **scope**, but the editor itself, its tools,
-and editing behavior remain consistent.
+and its behavior remain consistent.
+
+The hex editor allows modification of **existing data only**. Bytes may be overwritten,
+but data cannot be inserted or deleted.
+
+---
+
+## Hex Views and Scope
+
+Hex views determine which portion of the disk image is exposed to the editor.
+
+Common examples include:
+
+- Boot sector
+- File Allocation Table
+- Directories
+- Individual clusters or tracks
+- Entire disk image
+
+While the displayed data changes, navigation, editing behavior, and analysis tools
+remain the same across all views.
+
+---
+
+## Hex Editor Pane
+
+The hex editor pane displays the raw data for the current view.
+
+- Hexadecimal byte values are shown on the left
+- ASCII representation is shown on the right
+- Visual markers indicate track, side, and sector boundaries where applicable
+
+All hex views use the same editor and support the same editing operations.
+
+---
+
+## Data Inspector
+
+The **Data Inspector** panel appears on the right side of the editor.
+
+It displays the value under the cursor interpreted as various data types and allows
+those values to be edited directly. Editing a value in the Data Inspector overwrites
+the corresponding bytes in the editor.
+
+---
+
+### Data Inspector Header Fields
+
+The top of the Data Inspector displays read-only context information:
+
+- **Area**  
+  The region currently being viewed (for example, Boot Sector, FAT, Root Directory,
+  Data Area).
+
+- **Region**  
+  Appears in Boot Sector view and indicates the specific boot sector region.
+
+- **File**  
+  Appears when the current view corresponds to file data.
+
+- **CRC32**  
+  The CRC32 checksum of the currently selected data.
+
+All fields below these are editable data interpretations.
 
 ---
 
@@ -84,9 +147,11 @@ These actions are available in all hex views unless otherwise noted.
 
 Navigation controls appear on the toolbar depending on the current view scope.
 
+---
+
 ### Entire Disk View
 
-When viewing the **entire disk**, the following navigation controls are available:
+When viewing the **entire disk image**, the following navigation controls are available:
 
 - **Cluster n**  
   Displays the cluster corresponding to the topmost visible row.  
@@ -97,8 +162,8 @@ When viewing the **entire disk**, the following navigation controls are availabl
   Changing this value scrolls the editor to the specified sector.
 
 - **Track nn.n**  
-  Displays the current track.  
-  Tracks may be selected from a dropdown list or entered manually.
+  Displays the current track. Tracks may be selected from a dropdown list or entered
+  manually.
 
 These values update automatically as the editor is scrolled.
 
@@ -107,10 +172,13 @@ These values update automatically as the editor is scrolled.
 ### Scoped Views
 
 When viewing a specific region (such as the boot sector, FAT, directory, cluster, or
-track), navigation is limited to the current scope.
+track):
 
 - Disk-wide navigation controls are hidden
 - Positioning is relative to the selected region
+
+This limits navigation to the current scope and helps prevent unintended edits outside
+the selected area.
 
 ---
 
@@ -131,59 +199,17 @@ switching between regions within the current scope.
 Examples include:
 
 - **Boot Sector**  
-  - Sector 0
+  Sector 0
 
 - **File Allocation Table**  
-  - FAT 1 (Sector 1–2)
-  - FAT 2 (Sector 3–4)
+  FAT 1 (Sector 1–2)  
+  FAT 2 (Sector 3–4)
 
 - **Root Directory**  
-  - Sector ranges occupied by the directory
+  Sector ranges occupied by the directory
 
 - **Other Views**  
-  - One or more regions represented by the view (for example, cluster or sector ranges)
-
----
-
-## Hex Editor Pane
-
-The hex editor pane displays:
-
-- Hexadecimal byte values on the left
-- ASCII representation on the right
-- Navigation hints indicating track, side, and sector id boundaries
-
-All hex views share the same editor and editing behavior.
-
----
-
-## Data Inspector
-
-The **Data Inspector** panel appears on the right side of the editor.
-
-It displays the value under the cursor interpreted as various data types, and allows
-editing those values directly.
-
----
-
-### Data Inspector Header Fields
-
-The top of the Data Inspector displays read-only context information:
-
-- **Area**  
-  The region currently being viewed (for example, Boot Sector, FAT, Root Directory,
-  Data Area).
-
-- **Region**  
-  Appears in Boot Sector view and indicates the boot sector region.
-
-- **File**  
-  Appears when the current view corresponds to file data.
-
-- **CRC32**  
-  The CRC32 checksum of the currently selected data.
-
-All fields below these are editable data representations.
+  One or more regions represented by the view (for example, cluster or sector ranges)
 
 ---
 
@@ -202,11 +228,9 @@ information.
   Length of the selected region in hexadecimal, with the decimal value in parentheses.
 
 - **Cluster**  
-  Cluster containing the cursor or selection (visible in data area views).
+  Cluster containing the cursor or selection (visible when viewing the data area).
 
-- **Sector**  
-  Sector containing the cursor or selection.
-
+- **Sector**
 - **Track**
 - **Side**
 - **Sector Id**
@@ -235,7 +259,9 @@ All context menu actions behave identically to their toolbar counterparts.
 
 ---
 
-## Boot Sector Color Coding
+## View-Specific Visual Behavior
+
+### Boot Sector Color Coding
 
 When viewing the **Boot Sector**, bytes are color-coded by region:
 
@@ -249,7 +275,7 @@ These regions correspond to the **Region** field shown in the Data Inspector.
 
 ---
 
-## File Allocation Table Highlighting
+### File Allocation Table Highlighting
 
 When viewing the **File Allocation Table**:
 
@@ -261,6 +287,7 @@ This allows quick identification of FAT inconsistencies.
 
 ## Notes
 
-- All hex views support editing unless explicitly noted
+- All hex views support overwriting existing data only
+- Data cannot be inserted or deleted using the hex editor
 - Changes are staged until **Commit** is selected
 - Undo and redo apply only to hex editor operations
