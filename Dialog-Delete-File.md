@@ -1,5 +1,7 @@
 # Delete File
 
+![Delete File Dialog](assets/Delete-File-Dialog.png)
+
 The **Delete File** dialog confirms deletion of a file from the disk image and allows
 control over how the file’s data sectors are handled.
 
