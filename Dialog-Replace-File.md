@@ -1,5 +1,7 @@
 # Replace File
 
+![Replace File Dialog](assets/Replace-File-Dialog.png)
+
 The **Replace File** dialog allows you to replace the contents of an existing file in
 the disk image with data from an external file.
 
