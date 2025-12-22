@@ -143,7 +143,9 @@ Filter categories include:
 Provides access to **low-level hexadecimal views** of disk data within the active image.
 
 All hex views allow editing **except Raw Track Data**, which is read-only.  
-Edits are tracked as image modifications.
+Edits are tracked as image modifications.  
+
+See [[Hex Editor|Dialog-Hex-Editor]]
 
 ### Commands
 
