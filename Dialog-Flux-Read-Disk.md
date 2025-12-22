@@ -187,6 +187,7 @@ During a read operation, the track grid uses color coding to indicate activity a
 results for each track:
 
 - **Light Blue** — Track is currently being read
+- **Yellow** — Track is being retried
 - **Light Green** — Track was processed successfully
 - **Red** — Track processing failed
 - **Yellow (Unexpected Sectors)** — Track contains unexpected sectors
@@ -200,6 +201,7 @@ In addition to color coding, grid cells may display indicators reflecting the cu
 state or outcome:
 
 - **R** — Track is currently being read
+- **Retry count** — Number of retries that have occurred
 - **Bad sector count** — Number of bad sectors detected on the track
 
 ---
@@ -208,13 +210,13 @@ state or outcome:
 
 Hovering over a track cell displays additional information.
 
-The tooltip will always display the following:
+The tooltip will always display the track identifier:
 
 - **Track nn.n**
-- Header information from the .raw file (name, version, host_date, host_time)
 
 Additional details appear when applicable:
 
+- **Retries: nn** — Displayed if retries occurred
 - **Sectors: nn bad** — Displayed if bad sectors were detected
 - **Bad Sector Ids** — Lists affected sector IDs grouped into ranges  
   (for example: `1–2, 4–5, 9`)
