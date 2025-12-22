@@ -67,7 +67,11 @@ All changes are tracked using a modification stack and may be undone, redone, or
 
 ### Commands
 
-- **Boot Sector**
+- **Boot Sector**  
+  Opens the Boot Sector dialog, allowing inspection and modification of the boot record,
+BIOS Parameter Block (BPB), extended boot fields, and bootstrap code for the active
+image.  
+  See [[Boot Sector Dialog|Dialog-Edit-Boot-Sector]].
 - **File Allocation Table**
 - **File Properties**  
   Opens the File Properties dialog for the selected file.  
