@@ -248,6 +248,10 @@ When using **Flux Image Set**:
   Opens the Convert Flux Image dialog to convert the flux set to another supported
   image format
 
+- **Save Log Checkbox**  
+  When enabled, the console output is automatically saved alongside the flux image
+  set when it is saved.
+
 ---
 
 ## Console Output
@@ -263,7 +267,7 @@ This output is read-only and reflects the underlying command execution.
 - **Device Reset**  
   Runs the Greaseweazle `reset` command to reset the device
 
-- **Save Log**  
+- **Save Log Button**  
   Saves the contents of the console output window to a log file.
 
 ---
