@@ -98,7 +98,8 @@ The grid reflects both selection state and write progress in real time.
 
 During a write operation, the grid uses color coding to indicate status:
 
-- **Light Blue** — Track is currently being written
+- **Orange** — Track is currently being written
+- **Purple** — Track is currently being erased
 - **Yellow** — Track is being retried
 - **Green** — Track was written successfully
 - **Red** — Track write failed
@@ -110,25 +111,10 @@ During a write operation, the grid uses color coding to indicate status:
 
 Grid cells may display additional information:
 
-- **R** — Track is currently being written
+- **W** — Track is currently being written
+- **E** — Track is currently being erased
 - **Retry count** — Number of retries attempted
 - **Error count** — Number of sectors that failed to write
-
----
-
-### Track Tooltips
-
-Hovering over a track cell displays additional details.
-
-Normally, the tooltip shows:
-
-- **Track nn.n**
-
-If additional conditions occurred, the tooltip may also include:
-
-- **Retries: nn**
-- **Sectors: nn bad**
-- **Bad Sector Ids** listed as ranges (for example: `1–2, 4–5, 9`)
 
 ---
 
