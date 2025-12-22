@@ -102,7 +102,7 @@ Specifies the target image format for conversion.
 When a flux image set is loaded, the first track is analyzed and the BIOS Parameter
 Block is used to attempt automatic format detection.
 
-The format list matches the formats available in the **Read Disk** dialog.
+The format list includes common floppy disk layouts as well as special formats.
 
 ---
 
