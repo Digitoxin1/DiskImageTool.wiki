@@ -24,5 +24,6 @@
 - [[Edit Boot Sector|Dialog-Edit-Boot-Sector]]
 - [[Edit File Allocation Table|Dialog-Edit-FAT]]
 - [[Edit File Properties|Dialog-Edit-File-Properties]]
+- [[Replace File|Dialog-Replace-File]]
 
 
