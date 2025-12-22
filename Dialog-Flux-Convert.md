@@ -146,6 +146,53 @@ The grid reflects both processed data and real-time conversion progress.
 
 ---
 
+### Grid Color Coding
+
+During processing, the track grid uses color coding to indicate activity and
+results for each track:
+
+- **Light Blue** — Track is currently being read
+- **Light Green** — Track was read successfully
+- **Red** — Track read failed
+- **Yellow (Unexpected Sectors)** — Track contains unexpected sectors
+- **Gray** — Track is out of range for the selected format
+
+---
+
+### Cell Indicators
+
+In addition to color coding, grid cells may display indicators reflecting the current
+state or outcome:
+
+- **R** — Track is currently being read
+- **Bad sector count** — Number of bad sectors detected on the track
+
+---
+
+### Track Tooltips
+
+Hovering over a track cell displays additional information.
+
+The tooltip will always display the following:
+
+- **Track nn.n**
+- Header information from the .raw file (name, version, host_date, host_time)
+
+Additional details appear when applicable:
+
+- **Sectors: nn bad** — Displayed if bad sectors were detected
+- **Bad Sector Ids** — Lists affected sector IDs grouped into ranges  
+  (for example: `1–2, 4–5, 9`)
+- **Unexpected Sectors** — Listed individually in the format:  
+  `C:n H:n R:n N:n (nnnn)`  
+  Where:
+  - **C** — Cylinder
+  - **H** — Head
+  - **R** — Sector ID
+  - **N** — Size ID
+
+---
+
 ## Actions
 
 ### Preview
