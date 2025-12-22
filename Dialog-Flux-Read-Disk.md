@@ -264,8 +264,7 @@ This output is read-only and reflects the underlying command execution.
   Runs the Greaseweazle `reset` command to reset the device
 
 - **Save Log**  
-  When enabled, saves a log file alongside the flux image set  
-  *(Flux Image Set only)*
+  Saves the contents of the console output window to a log file.
 
 ---
 
