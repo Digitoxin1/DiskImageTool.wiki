@@ -134,8 +134,9 @@ The list includes common 5.25" and 3.5" formats as well as special layouts such 
 ProCopy, DMF, XDF, and 2HD.
 
 Some formats restrict the available output types:
-- Certain formats are limited to **HxC HFE Image** and **Flux Image Set**
-- **Custom Format** is available only when the output type is **Flux Image Set**
+- Certain advanced formats are limited to **HxC HFE Image** and **Flux Image Set**
+- Selecting **Custom Format** forces the output type to **Flux Image Set**
+  (the output type selector is disabled)
 
 When a format restricts output types, the output type selector is updated
 accordingly.
