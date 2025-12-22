@@ -229,18 +229,29 @@ been processed using both devices, an additional control appears:
 - **Source**  
   Selects which converted result is used when importing or saving.
 
-The track grid and console output state are preserved when switching devices.
+The track grid, console output state, and status bar state are preserved when switching devices.
 
 ---
 
 ## Status Bar
 
-The status bar displays live conversion status:
+The status bar displays live status information during disk reads:
+- **Device**  
+  Displays the device used when processing (Greaseweazle or Kryoflux)
 
-- **Track nn Side n** — Track and side currently being processed
-- **Action** — Current operation
-- **Total Bad Sectors** — Appears if bad sectors are detected
-- **Total Unexpected Sectors** — Appears if unexpected sectors are detected
+- **Track nn Side n**  
+  Indicates the track and side currently being read
+
+- **Action**  
+  Displays the current operation (Reading, Retrying, Failed, Complete, Aborted, Error)
+
+- **Total Bad Sectors**  
+  Displays the total number of bad sectors detected during the read operation.
+  This item appears only when one or more bad sectors are found.
+
+- **Total Unexpected Sectors**  
+  Displays the total number of unexpected sectors detected during the read operation.
+  This item appears only when one or more unexpected sectors are found.
 
 ---
 
