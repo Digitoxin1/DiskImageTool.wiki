@@ -1,5 +1,7 @@
 # Import Files
 
+![Import Files Dialog](assets/Import-Files-Dialog.png)
+
 The **Import Files** dialog allows you to import external files from the host system
 into the active disk image.
 
