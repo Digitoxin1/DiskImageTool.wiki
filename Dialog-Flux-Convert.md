@@ -153,7 +153,7 @@ results for each track:
 
 - **Light Blue** — Track is currently being read
 - **Light Green** — Track was processed successfully
-- **Red** — Track processing failed
+- **Red** — Warnings/Errors during track processing
 - **Gray** — Track is out of range for the selected format
 
 ---
