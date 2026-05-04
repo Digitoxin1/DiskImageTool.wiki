@@ -1,7 +1,5 @@
 # Text Viewer
 
-![Text Viewer Dialog](assets/Text-Viewer-Dialog.png)
-
 The **Text Viewer** dialog displays plain text content in a read-only or
 editable multi-line text box.
 
