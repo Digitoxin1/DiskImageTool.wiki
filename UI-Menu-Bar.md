@@ -45,6 +45,13 @@ Commands for opening, saving, closing, and exiting disk images.
 ### Commands
 
 - **Open**
+- **Recent**  
+  A dynamic submenu listing recently opened image files and recently used folders.  
+  The list is rebuilt each time the submenu is opened and includes keyboard mnemonics for quick access.  
+  - Recent files and recent folders are shown in separate sections, separated by a divider.
+  - Entries whose file or folder no longer exists on disk appear disabled.
+  - A trailing **Clear Recent** command clears both lists.
+  - When no recent entries exist, a single **(Empty)** placeholder is shown.
 - **Reload from Disk**  
   Reloads the image from disk while preserving all modifications using the internal modification stack.
 - **New Image**  
@@ -270,6 +277,14 @@ Read-only analytical reports for the active image.
   Detects **write splices**, indicating where writing began and new data overwrote  
   existing magnetic data.  
   These locations are commonly used for copy protection, diagnostics, and authenticity analysis.
+- **Image Analysis (XML)**  
+  Generates a structured XML report describing the active image's summary,
+  boot record, file system, identification, and checksum data.  
+  The report is displayed in the XML viewer, where it can be saved to disk.  
+  See [[XML Viewer Dialog|Dialog-XML-Viewer]]
+- **Batch Image Analysis (XML)**  
+  Generates a single XML report covering all currently loaded images in the workspace.  
+  Enabled only when more than one image is open.
 
 Reports never modify image data.
 
@@ -304,6 +319,8 @@ Access to project information and application details.
 ### Commands
 
 - **Project Page**
+- **Documentation**  
+  Opens the online DiskImageTool documentation (this wiki) in the default browser.
 - **Check for Update**
 - **Change Log**
 - **About DiskImageTool**

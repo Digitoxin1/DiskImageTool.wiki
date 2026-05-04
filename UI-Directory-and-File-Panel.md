@@ -249,6 +249,13 @@ to be replaced with data from an external file.
   Disabled under the same conditions as *View File*.  
   The text viewer is **read-only**.
 
+- **View Crosslinked Files**  
+  Appears only when the selected file shares one or more clusters with another file
+  (cross-linked cluster chain, shown as **CL** in the **Err** column).  
+  Opens a view listing every other file that shares clusters with the selected file,
+  allowing the cross-link to be investigated.  
+  Hidden for multi-file selections.
+
 ---
 
 ### Importing and Directory Creation
@@ -283,13 +290,36 @@ to be replaced with data from an external file.
   Marks the file as deleted using DOS-style deletion.
   The directory entry is retained, but the first character is replaced with `0xE5`.  
   When multiple files are selected, this becomes **Delete Selected Files**.  
+  Hidden for entries that are already deleted.
 
   See [[Delete File Dialog|Dialog-Delete-File]]
+
+- **Undelete File / Undelete Directory**  
+  Appears only when the selected entry is already deleted.  
+  Restores the directory entry by prompting for the first character of the original
+  file or directory name, which was overwritten with `0xE5` during deletion.  
+  The caption automatically changes between **Undelete File** and
+  **Undelete Directory** based on the entry type.  
+  Disabled when the entry cannot be safely undeleted (for example, when its clusters
+  have been reused by another file).  
+  Hidden for multi-file selections.  
+
+  See [[Undelete File Dialog|Dialog-Undelete-File]]
 
 - **Remove File**  
   Completely removes the file from the directory.  
   If the file has not already been deleted, the Delete File dialog is shown first.  
   When multiple files are selected, this becomes **Remove Selected Files**.
+
+---
+
+### File Repair
+
+- **Fix File Size**  
+  Appears only when the selected file has a stored size that does not match its
+  actual cluster allocation.  
+  Updates the directory entry's size field to match the true allocated size.  
+  Hidden for multi-file selections.
 
 ---
 
@@ -301,6 +331,7 @@ When multiple files are selected:
 - **Export File** becomes **Export Selected Files**
 - **Replace File** is disabled
 - **View File** and **View File as Text** are disabled
+- **View Crosslinked Files** is hidden
 - **View Root Directory / View Parent Directory** is enabled only if all files are in
   the same directory
 - **Import Files** is enabled only if all files are in the same directory
@@ -308,7 +339,9 @@ When multiple files are selected:
 - **New Directory** is enabled only if all files are in the same directory
 - **New Directory Here** is disabled
 - **Delete File** becomes **Delete Selected Files**
+- **Undelete File / Undelete Directory** is hidden
 - **Remove File** becomes **Remove Selected Files**
+- **Fix File Size** is hidden
 
 ---
 

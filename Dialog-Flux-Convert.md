@@ -15,7 +15,7 @@ does not modify the original flux data.
 
 The dialog can be opened in multiple ways:
 
-- **Menu:** **Flux → Convert Flux Image**  
+- **Menu:** **Flux -> Convert Flux Image**  
   Prompts you to select any `.raw` file from a flux image set.
 
 - **Drag and Drop:**  
@@ -24,16 +24,36 @@ The dialog can be opened in multiple ways:
   - Any `.raw` file within a flux image set  
   onto the main application window opens this dialog automatically.
 
+- **From the Read Disk dialog:**  
+  Clicking **Convert** in the [[Read Disk Dialog|Dialog-Flux-Read-Disk]] after
+  a Flux Image Set has been captured.
+
 Only one flux image set is loaded at a time.
+
+---
+
+## Contextual Help
+
+The dialog includes the Windows **Help (?)** button in the title bar.
+
+- Click the **?** button, then click any control to display a short description
+  of what the control does.
+- Tooltips and help text are populated from the application's Help string
+  resources and are included in the installed language packs.
+
+When Greaseweazle is selected as the conversion device, conversion is driven
+through the embedded .NET API and runs as an in-process asynchronous operation.
+Kryoflux conversions continue to run the external Kryoflux toolchain.
 
 ---
 
 ## Overview
 
-Convert Flux Image processes raw flux data and produces a converted image using a
-selected device and format.
+Convert Flux Image processes raw flux data and produces a converted image using
+a selected device and format.
 
-The dialog always opens with a flux image set already loaded and ready for processing.
+The dialog always opens with a flux image set already loaded and ready for
+processing.
 
 ---
 
@@ -41,7 +61,8 @@ The dialog always opens with a flux image set already loaded and ready for proce
 
 Selects the device backend used for conversion.
 
-Only devices configured in **Flux Configuration** are shown.
+Only devices configured in [[Flux Configuration|Dialog-Flux-Configuration]] are
+shown.
 
 - **Greaseweazle**
 - **Kryoflux**

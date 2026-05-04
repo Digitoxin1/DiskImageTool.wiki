@@ -64,17 +64,14 @@ to the new image.
 - Only boot sectors compatible with the chosen format are shown
 - Changing the disk format updates the available boot sector options
 
----
+### User-defined Boot Sectors
 
-## Import Files
+In addition to the built-in boot sector definitions, DiskImageTool will load
+user-defined entries from a `BootSector.xml` file located next to the application
+executable if one is present.
 
-The **Import Files** option controls what happens after the image is created.
-
-- When **unchecked**, the new image is created and opened empty
-- When **checked**, the **Import Files** dialog is opened immediately after clicking
-  **OK**, allowing files to be added to the image right away
-
-This option does not affect the image format or boot sector selection.
+User-defined boot sectors are merged with the built-in list and appear in the same
+drop-down, filtered by the selected disk format in the same way.
 
 ---
 
@@ -83,7 +80,6 @@ This option does not affect the image format or boot sector selection.
 ### Ok
 
 - Creates the new disk image using the selected options
-- If **Import Files** is enabled, opens the Import Files dialog after creation
 
 ---
 

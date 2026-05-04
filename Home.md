@@ -24,3 +24,26 @@ work together.
 - [[Checksums Panel|UI-Checksums-Panel]]
 - [[Directory and File Panel|UI-Directory-and-File-Panel]]
 - [[Status Bar|UI-Status-Bar]]
+
+---
+
+## Dialogs
+
+Individual dialogs are documented separately and grouped by area in the sidebar:
+
+- **Disk Images** - creating, editing, and inspecting images
+  (New Disk Image, Edit Boot Sector, Edit FAT, Hex Editor, Find, Raw Track
+  Data, XML Viewer).
+- **Files and Directories** - managing entries inside an image
+  (Edit File Properties, Import Files, Replace File, Delete File, Undelete
+  File).
+- **Disk** - reading from and writing to a physical floppy drive
+  (Read Disk, Write Disk).
+- **Flux** - flux-based workflows using supported hardware
+  (Flux Configuration, Read Disk, Write Disk, Convert Flux Image, Erase Disk,
+  Clean Drive).
+- **Miscellaneous** - supporting dialogs used by multiple features
+  (Text Viewer, File Drop, Generate Volume Serial Number, Image Scan Progress,
+  Save All Prompt).
+
+See the sidebar for the full list of pages.

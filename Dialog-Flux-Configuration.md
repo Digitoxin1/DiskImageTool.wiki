@@ -10,7 +10,7 @@ configuration.
 
 ## How to Open
 
-- Menu: **Options → Flux Configuration**
+- Menu: **Options -> Flux Configuration**
 
 ---
 
@@ -183,4 +183,7 @@ portable.
 
 - Flux support is optional and requires compatible hardware.
 - Only configured devices appear in related Flux menu options.
-- KryoFlux support is present for configuration and conversion workflows.
+- Both Greaseweazle and KryoFlux are fully supported for the conversion, read,
+  and write workflows in which each device participates. Some operations (such
+  as writing a disk) are specific to the Greaseweazle toolchain; others (such
+  as Kryoflux-based verification) require KryoFlux to also be configured.
