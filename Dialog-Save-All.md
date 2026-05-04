@@ -1,7 +1,5 @@
 # Save All Prompt
 
-![Save All Prompt Dialog](assets/Save-All-Dialog.png)
-
 The **Save All Prompt** dialog is shown when a workspace-wide action needs a
 per-image answer and allows the user to decide once for all remaining images
 rather than being prompted separately for each one.
