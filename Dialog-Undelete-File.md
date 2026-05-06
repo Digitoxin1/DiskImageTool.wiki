@@ -10,18 +10,13 @@ with `0xE5` during deletion.
 
 ## How to Open
 
-The dialog is opened from the directory and file panel context menu:
+- Context Menu: **Undelete File** (for deleted files)
+- Context Menu: **Undelete Directory** (for deleted directories)
 
-- Right-click a deleted entry (marked with a red **D** in the **Err** column)
-  and select:
-  - **Undelete File**, for deleted files
-  - **Undelete Directory**, for deleted directories
-
-See [[Directory and File Panel|UI-Directory-and-File-Panel]] for more
-information.
-
-The menu item is only visible for entries that are currently deleted, and is
-only enabled when the file or directory can be safely undeleted.
+The context menu is opened on a deleted entry in the
+[[Directory and File Panel|UI-Directory-and-File-Panel]]. The corresponding
+menu item is visible only for entries that are currently deleted, and is
+enabled only when the file or directory can be safely undeleted.
 
 The dialog title changes to reflect the entry type:
 
@@ -37,8 +32,8 @@ character of its name in the directory entry is replaced with `0xE5`. The rest
 of the name, extension, attributes, and cluster chain are preserved.
 
 The Undelete dialog shows the remaining filename with a **?** placeholder in
-the position of the missing first character, and asks you to supply that
-character so the entry can be restored.
+the position of the missing first character, and prompts for that character
+so the entry can be restored.
 
 The caller verifies in advance that undeletion is safe (for example, that the
 original cluster chain has not been reused by another file). If it is not, the

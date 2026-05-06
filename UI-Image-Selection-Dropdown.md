@@ -13,14 +13,14 @@ for most menu, toolbar, and editing operations.
 ## Purpose
 
 The image selection dropdown answers the question:
+**"Which image is currently being worked on?"**
 
-> *“Which image am I currently working on?”*
+It provides:
 
-It allows users to:
-- See all loaded images at a glance
-- Identify images with unsaved changes
-- Switch the active image quickly
-- Work efficiently with multiple images in a single workspace
+- A view of all loaded images at a glance
+- Visual identification of images with unsaved changes
+- Quick switching between active images
+- Efficient handling of multiple images in a single workspace
 
 ---
 

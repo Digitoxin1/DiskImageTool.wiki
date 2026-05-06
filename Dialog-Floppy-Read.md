@@ -68,18 +68,18 @@ Each cell reflects the status of the corresponding track.
 
 ### Track Status Colors
 
-- **Blue** - Track is currently being read
-- **Light Green** - Track was read successfully
-- **Red** - Track read failed
+- **Blue** — Track is currently being read
+- **Light Green** — Track was read successfully
+- **Red** — Track read failed
 
 A cell marked red additionally shows the **number of bad sectors** detected
 on that track.
 
 ### Status Bar
 
-- **Action** - the current operation (Reading, Complete, Aborted).
-- **Track nn Side n** - the track currently being read.
-- **Bad Sectors** - a running total of bad sectors, updated when errors are
+- **Action** — the current operation (Reading, Complete, Aborted).
+- **Track nn Side n** — the track currently being read.
+- **Bad Sectors** — a running total of bad sectors, updated when errors are
   encountered.
 
 ---

@@ -92,7 +92,7 @@ Changing the output type updates available options throughout the dialog.
 When the primary **Output Type** is **Flux Image Set**, a second output type
 can be produced alongside the flux data:
 
-- **None** - produce only the flux image set (default)
+- **None** — produce only the flux image set (default)
 - **Basic Sector Image**
 - **HxC HFE Image**
 
@@ -104,10 +104,10 @@ archival flux data and a ready-to-use image.
 
 Each output type has its own extension selector:
 
-- **Basic Sector Image** - available extensions depend on the selected format.
+- **Basic Sector Image** — available extensions depend on the selected format.
   The selected extension is remembered between sessions.
-- **HxC HFE Image** - fixed to `.hfe`.
-- **Flux Image Set** - fixed to `.raw`.
+- **HxC HFE Image** — fixed to `.hfe`.
+- **Flux Image Set** — fixed to `.raw`.
 
 ---
 
@@ -162,9 +162,9 @@ These fields determine **where** output files are written.
 - **Image Location**  
   Available only when a secondary image is produced (Output Type 2 is not
   **None**). Selects where the secondary image is written:
-  - **Root Folder** - same as the configured flux root folder
-  - **Flux Folder** - inside the flux image set folder itself
-  - **Custom** - a user-chosen location
+  - **Root Folder** — same as the configured flux root folder
+  - **Flux Folder** — inside the flux image set folder itself
+  - **Custom** — a user-chosen location
 
 - **Image Folder**  
   Shown only when **Image Location** is **Custom**. Specifies the folder used
@@ -229,12 +229,12 @@ re-reading.
 During a read or verify operation, the track grid uses color coding to indicate
 activity and results for each track:
 
-- **Light Blue** - Track is currently being read
-- **Yellow** - Track is being retried
-- **Light Green** - Track was read successfully
-- **Red** - Track read failed
-- **Yellow (Unexpected Sectors)** - Track contains unexpected sectors
-- **Gray** - Track is out of range for the selected format
+- **Light Blue** — Track is currently being read
+- **Yellow** — Track is being retried
+- **Light Green** — Track was read successfully
+- **Red** — Track read failed
+- **Yellow (Unexpected Sectors)** — Track contains unexpected sectors
+- **Gray** — Track is out of range for the selected format
 
 When the grid is backed by the Kryoflux status (during a Verify operation),
 Kryoflux-specific colors and flag indicators may also appear.
@@ -246,9 +246,9 @@ legend.
 In addition to color coding, grid cells may display indicators reflecting the
 current state or outcome:
 
-- **R** - Track is currently being read
-- **Retry count** - Number of retries that have occurred
-- **Bad sector count** - Number of bad sectors detected on the track
+- **R** — Track is currently being read
+- **Retry count** — Number of retries that have occurred
+- **Bad sector count** — Number of bad sectors detected on the track
 
 ### Track Tooltips
 
@@ -260,17 +260,17 @@ The tooltip will always display the track identifier:
 
 Additional details appear when applicable:
 
-- **Retries: nn** - Displayed if retries occurred
-- **Sectors: nn bad** - Displayed if bad sectors were detected
-- **Bad Sector Ids** - Lists affected sector IDs grouped into ranges  
+- **Retries: nn** — Displayed if retries occurred
+- **Sectors: nn bad** — Displayed if bad sectors were detected
+- **Bad Sector Ids** — Lists affected sector IDs grouped into ranges  
   (for example: `1-2, 4-5, 9`)
-- **Unexpected Sectors** - Listed individually in the format:  
+- **Unexpected Sectors** — Listed individually in the format:  
   `C:n H:n R:n N:n (nnnn)`  
   Where:
-  - **C** - Cylinder
-  - **H** - Head
-  - **R** - Sector ID
-  - **N** - Size ID
+  - **C** — Cylinder
+  - **H** — Head
+  - **R** — Sector ID
+  - **N** — Size ID
 
 ### Track Selection
 
@@ -382,7 +382,7 @@ execution.
 
 ---
 
-## Footer Controls
+## Additional Controls
 
 - **Device Reset**  
   Resets the Greaseweazle device. Equivalent to issuing a `reset` command.

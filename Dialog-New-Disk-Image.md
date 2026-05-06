@@ -2,17 +2,17 @@
 
 ![New Disk Image Dialog](assets/New-Disk-Image-Dialog.png)
 
-The **New Disk Image** dialog is used to create a new, empty disk image using a
-predefined format and boot sector.
+The **New Disk Image** dialog creates a new, empty disk image using a predefined
+format and boot sector.
 
-It allows you to select a target disk layout, choose an appropriate boot sector,
-and optionally import files immediately after creation.
+A target disk layout and a compatible boot sector can be selected before creation,
+and files may be imported immediately afterward.
 
 ---
 
 ## How to Open
 
-- Menu: **File → New Image**
+- Menu: **File -> New Image**
 
 ---
 
@@ -57,8 +57,8 @@ versa.
 
 ## Boot Sector
 
-The **Boot Sector** drop-down allows you to select a predefined boot sector to apply
-to the new image.
+The **Boot Sector** drop-down selects a predefined boot sector to apply to the new
+image.
 
 - The list is **filtered automatically** based on the selected disk format
 - Only boot sectors compatible with the chosen format are shown
@@ -101,4 +101,3 @@ drop-down, filtered by the selected disk format in the same way.
 ## See Also
 
 - [[File Menu|UI-Menu-Bar#file]]
-

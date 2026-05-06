@@ -75,21 +75,21 @@ Each cell reflects the status of the corresponding track.
 
 ### Track Status Colors
 
-- **Yellow** - Track is currently being formatted
-- **Blue** - Track is currently being written
-- **Purple** - Track is currently being verified
-- **Light Green** - Track was written successfully
-- **Red** - Track write, format, or verify failed
+- **Yellow** — Track is currently being formatted
+- **Blue** — Track is currently being written
+- **Purple** — Track is currently being verified
+- **Light Green** — Track was written successfully
+- **Red** — Track write, format, or verify failed
 
 A cell marked red additionally shows the **number of bad sectors** detected
 on that track.
 
 ### Status Bar
 
-- **Action** - the current operation (Writing, Formatting, Verifying, Complete,
+- **Action** — the current operation (Writing, Formatting, Verifying, Complete,
   Aborted).
-- **Track nn Side n** - the track currently being written.
-- **Bad Sectors** - a running total of bad sectors, updated when errors are
+- **Track nn Side n** — the track currently being written.
+- **Bad Sectors** — a running total of bad sectors, updated when errors are
   encountered.
 
 ---
@@ -136,5 +136,5 @@ progress and becomes **Close** once the operation ends.
 - Writing does not modify the source image in the workspace.
 - The write operation is destructive to the physical disk.
 - On an unformatted disk or a disk of an incompatible format, **Format Disk**
-  is enabled automatically; uncheck it only if you have already formatted the
-  disk externally.
+  is enabled automatically. It should be unchecked only when the disk has
+  already been formatted externally.

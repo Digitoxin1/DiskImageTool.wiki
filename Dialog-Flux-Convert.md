@@ -15,18 +15,12 @@ does not modify the original flux data.
 
 The dialog can be opened in multiple ways:
 
-- **Menu:** **Flux -> Convert Flux Image**  
-  Prompts you to select any `.raw` file from a flux image set.
-
-- **Drag and Drop:**  
-  Dragging either:
-  - The parent folder of a flux image set, or
-  - Any `.raw` file within a flux image set  
-  onto the main application window opens this dialog automatically.
-
-- **From the Read Disk dialog:**  
-  Clicking **Convert** in the [[Read Disk Dialog|Dialog-Flux-Read-Disk]] after
-  a Flux Image Set has been captured.
+- Menu: **Flux -> Convert Flux Image**  
+  Prompts for any `.raw` file from a flux image set.
+- Drag and drop the parent folder of a flux image set, or any `.raw` file
+  within one, onto the main application window.
+- The **Convert** button in the [[Read Disk|Dialog-Flux-Read-Disk]] dialog,
+  after a Flux Image Set has been captured.
 
 Only one flux image set is loaded at a time.
 
@@ -91,7 +85,7 @@ This setting is remembered separately for each device.
 
 Specifies the name used when saving or importing the converted image.
 
-- Defaults to the name of the flux image set’s parent folder
+- Defaults to the name of the flux image set's parent folder
 - Required before importing or saving
 
 ### Extension
@@ -172,16 +166,17 @@ The grid reflects both processed data and real-time conversion progress.
 During processing, the track grid uses color coding to indicate activity and
 results for each track:
 
-- **Light Blue** - Track is currently being read
-- **Light Green** - Track was processed successfully
-- **Red** - Warnings/Errors during track processing
-- **Gray** - Track is out of range for the selected format
+- **Light Blue** — Track is currently being read
+- **Light Green** — Track was processed successfully
+- **Red** — Warnings/Errors during track processing
+- **Gray** — Track is out of range for the selected format
 
 Kryoflux specific:
 
-- **Yellow** - Track as processed successfully, but with **Flags**
-- **Orange** - **Mismatch** status
-- **Light Gray** - Unformatted
+- **Yellow** — Track was processed successfully, but with **Flags**
+- **Orange** — **Mismatch** status
+- **Light Gray** — Unformatted
+
 ---
 
 ### Cell Indicators
@@ -189,12 +184,12 @@ Kryoflux specific:
 In addition to color coding, grid cells may display indicators reflecting the current
 state or outcome:
 
-- **R** - Track is currently being read
-- **Bad sector count** - Number of bad sectors detected on the track
+- **R** — Track is currently being read
+- **Bad sector count** — Number of bad sectors detected on the track
 
 Kryoflux specific:
 
--  **Flags** - If a track has a single flag is will be displayed, otherwise +n where n is the number of flags.
+- **Flags** — If a track has a single flag, it will be displayed; otherwise `+n` is shown, where `n` is the number of flags.
 
 ---
 
@@ -209,18 +204,18 @@ The tooltip will always display the following:
 
 Additional details appear when applicable:
 
-- **Sectors: nn bad** - Displayed if bad sectors were detected
-- **Bad Sector Ids** - Lists affected sector IDs grouped into ranges  
-  (for example: `1–2, 4–5, 9`)
-- **Unexpected Sectors** - Listed individually in the format:  
+- **Sectors: nn bad** — Displayed if bad sectors were detected
+- **Bad Sector Ids** — Lists affected sector IDs grouped into ranges  
+  (for example: `1-2, 4-5, 9`)
+- **Unexpected Sectors** — Listed individually in the format:  
   `C:n H:n R:n N:n (nnnn)`  
   Where:
-  - **C** - Cylinder
-  - **H** - Head
-  - **R** - Sector ID
-  - **N** - Size ID
-- **Status** - Kryoflux status
-- **Flags** - Kryoflux flags listed individually in the format:  
+  - **C** — Cylinder
+  - **H** — Head
+  - **R** — Sector ID
+  - **N** — Size ID
+- **Status** — Kryoflux status
+- **Flags** — Kryoflux flags listed individually in the format:  
   `Flag: Description`
 
 ---
@@ -253,8 +248,8 @@ flux image set to be processed again with different settings.
 
 ### Discard
 
-Discards the currently processed image and clears the currently loaded flux image set.
-You can then open a different flux image set for conversion.
+Discards the currently processed image and clears the currently loaded flux image
+set. A different flux image set can then be opened for conversion.
 
 ---
 
@@ -314,23 +309,25 @@ The track grid, console output state, and status bar state are preserved when sw
 
 ## Status Bar
 
-The status bar displays live status information during disk reads:
+The status bar displays live status information during conversion:
+
 - **Device**  
-  Displays the device used when processing (Greaseweazle or Kryoflux)
+  Displays the device used for processing (Greaseweazle or Kryoflux).
 
 - **Track nn Side n**  
-  Indicates the track and side currently being read
+  Indicates the track and side currently being processed.
 
 - **Action**  
-  Displays the current operation (Reading, Retrying, Failed, Complete, Aborted, Error)
+  Displays the current operation (Reading, Retrying, Failed, Complete, Aborted,
+  Error).
 
 - **Total Bad Sectors**  
-  Displays the total number of bad sectors detected during the read operation.
-  This item appears only when one or more bad sectors are found.
+  Displays the total number of bad sectors detected during the conversion.
+  Appears only when one or more bad sectors are found.
 
 - **Total Unexpected Sectors**  
-  Displays the total number of unexpected sectors detected during the read operation.
-  This item appears only when one or more unexpected sectors are found.
+  Displays the total number of unexpected sectors detected during the conversion.
+  Appears only when one or more unexpected sectors are found.
 
 ---
 

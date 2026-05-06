@@ -12,7 +12,7 @@ image files.
 
 ## How to Open
 
-- Menu: **Flux → Greaseweazle → Erase Disk**
+- Menu: **Flux -> Greaseweazle -> Erase Disk**
 
 This dialog is available only when Greaseweazle support is configured.
 
@@ -20,12 +20,12 @@ This dialog is available only when Greaseweazle support is configured.
 
 ## Overview
 
-The Erase Disk dialog allows selective or full erasure of disk tracks using the
+The Erase Disk dialog supports selective or full erasure of disk tracks using the
 connected Greaseweazle device.
 
-You can control which tracks are erased, how many revolutions are used, and whether a
-high-frequency erase signal is applied. The dialog also provides real-time visual
-feedback during the erase process.
+The dialog provides control over which tracks are erased, how many revolutions are
+used, and whether a high-frequency erase signal is applied. Real-time visual
+feedback is shown during the erase operation.
 
 ---
 

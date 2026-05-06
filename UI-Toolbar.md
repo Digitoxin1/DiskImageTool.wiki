@@ -15,7 +15,7 @@ Toolbar items may be enabled, disabled, shown, or hidden depending on image stat
 
 Opens a disk image file.
 
-- Equivalent to **File → Open**
+- Equivalent to **File -> Open**
 - Opens the selected image without closing existing images
 - The newly opened image becomes the **active image**
 
@@ -25,7 +25,7 @@ Opens a disk image file.
 
 Saves the currently active image.
 
-- Equivalent to **File → Save**
+- Equivalent to **File -> Save**
 - Disabled when no unsaved changes exist
 
 ---
@@ -34,7 +34,7 @@ Saves the currently active image.
 
 Saves the active image to a new file.
 
-- Equivalent to **File → Save As**
+- Equivalent to **File -> Save As**
 - Prompts for a destination path
 
 ---
@@ -43,7 +43,7 @@ Saves the active image to a new file.
 
 Saves all modified open images.
 
-- Equivalent to **File → Save All**
+- Equivalent to **File -> Save All**
 - Only images with unsaved changes are written
 
 ---
@@ -52,7 +52,7 @@ Saves all modified open images.
 
 Closes the active image.
 
-- Equivalent to **File → Close**
+- Equivalent to **File -> Close**
 - Prompts to save changes if necessary
 
 ---
@@ -61,7 +61,7 @@ Closes the active image.
 
 Closes all open images.
 
-- Equivalent to **File → Close All**
+- Equivalent to **File -> Close All**
 - Prompts to save changes for each modified image
 
 ---
@@ -72,7 +72,7 @@ Closes all open images.
 
 Displays properties for the currently selected file.
 
-- Equivalent to **Edit → File Properties**
+- Equivalent to **Edit -> File Properties**
 - Disabled when no file is selected
 - Opens the File Properties dialog for the selected entry.
 - When multiple entries are selected, a multi-file version of the dialog is shown.
@@ -83,7 +83,7 @@ Displays properties for the currently selected file.
 
 Exports the currently selected file to the host filesystem.
 
-- Equivalent to **Edit → Export File**
+- Equivalent to **Edit -> Export File**
 - Disabled when no file is selected
 
 ---
@@ -92,7 +92,7 @@ Exports the currently selected file to the host filesystem.
 
 Imports files into the active image.
 
-- Equivalent to **Edit → Import Files**
+- Equivalent to **Edit -> Import Files**
 - Imported files are placed in the **root directory**, regardless of the current directory selection
 
 ---
@@ -103,7 +103,7 @@ Imports files into the active image.
 
 Undoes the most recent modification to the active image.
 
-- Equivalent to **Edit → Undo**
+- Equivalent to **Edit -> Undo**
 - Disabled when no undoable actions exist
 
 ---
@@ -112,7 +112,7 @@ Undoes the most recent modification to the active image.
 
 Reapplies the most recently undone modification.
 
-- Equivalent to **Edit → Redo**
+- Equivalent to **Edit -> Redo**
 - Disabled when no redoable actions exist
 
 ---

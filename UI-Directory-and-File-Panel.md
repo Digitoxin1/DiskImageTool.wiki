@@ -2,7 +2,7 @@
 
 ![Directory and File Panel](assets/File-Panel.png)
 
-The **Directory and File Panel** displays the contents of the active image’s filesystem.
+The **Directory and File Panel** displays the contents of the active image's filesystem.
 It presents files and directories in a structured, sortable grid and provides visual
 indicators for modification state, errors, and special conditions.
 
@@ -103,13 +103,9 @@ Possible values:
   - **D** — Directory
   - **V** — Volume Label
 
-Attributes are displayed as letters when set or **“-”** when not set.
+Attributes are displayed as letters when set or `-` when not set.
 
-Example:
-
-A - - - - -
-
-Indicates only the Archive attribute is set.
+For example, `A - - - - -` indicates that only the Archive attribute is set.
 
 ---
 
@@ -177,7 +173,7 @@ the directory as a whole.
   Opens the File Properties dialog and creates a new subdirectory under the selected
   directory.
 
-  See [[File Properties Dialog|Dialog-Edit-File-Properties]]
+  See [[File Properties|Dialog-Edit-File-Properties]]
 
 ---
 
@@ -191,9 +187,9 @@ Menu options are enabled or disabled based on selection type and context.
 ### File Operations
 
 - **Edit File Properties**  
-  Opens the File Properties dialog, allowing you to view and modify file metadata,
-timestamps, and attributes for the currently selected file or files.  
-  See [[File Properties Dialog|Dialog-Edit-File-Properties]]
+  Opens the File Properties dialog for viewing and modifying file metadata,
+  timestamps, and attributes on the currently selected file or files.  
+  See [[File Properties|Dialog-Edit-File-Properties]]
 
 - **Export File**  
   Exports the selected entry.  
@@ -206,8 +202,8 @@ timestamps, and attributes for the currently selected file or files.
   When multiple entries are selected, this becomes **Export Selected Files**.
 
 - **Replace File**  
-  Opens the Replace File dialog, allowing the contents of an existing file in the image
-to be replaced with data from an external file.  
+  Opens the Replace File dialog, which replaces the contents of an existing file
+  in the image with data from an external file.
 
   Disabled for:
   - 0-byte files
@@ -216,7 +212,7 @@ to be replaced with data from an external file.
 
   Disabled entirely when multiple entries are selected.  
 
-  See [[Replace File Dialog|Dialog-Replace-File]]
+  See [[Replace File|Dialog-Replace-File]]
 
 ---
 
@@ -265,7 +261,7 @@ to be replaced with data from an external file.
   selected entry.  
   Enabled only when all selected entries are in the same directory.  
 
-  See [[Import Files Dialog|Dialog-Import-Files]]
+  See [[Import Files|Dialog-Import-Files]]
 
 - **Import Files Here**  
   Opens the Import Files dialog and inserts files immediately before the selected entry.  
@@ -276,7 +272,7 @@ to be replaced with data from an external file.
   directory as the selected entry.  
   Enabled only when all selected entries are in the same directory.  
 
-  See [[File Properties Dialog|Dialog-Edit-File-Properties]]
+  See [[File Properties|Dialog-Edit-File-Properties]]
 
 - **New Directory Here**  
   Creates a new directory immediately before the selected entry.  
@@ -292,7 +288,7 @@ to be replaced with data from an external file.
   When multiple files are selected, this becomes **Delete Selected Files**.  
   Hidden for entries that are already deleted.
 
-  See [[Delete File Dialog|Dialog-Delete-File]]
+  See [[Delete File|Dialog-Delete-File]]
 
 - **Undelete File / Undelete Directory**  
   Appears only when the selected entry is already deleted.  
@@ -304,7 +300,7 @@ to be replaced with data from an external file.
   have been reused by another file).  
   Hidden for multi-file selections.  
 
-  See [[Undelete File Dialog|Dialog-Undelete-File]]
+  See [[Undelete File|Dialog-Undelete-File]]
 
 - **Remove File**  
   Completely removes the file from the directory.  
@@ -374,4 +370,3 @@ This behavior applies only to single-file selections.
 - [[UI Overview|UI-Overview]]
 - [[Summary Panel|UI-Summary-Panel]]
 - [[Checksums Panel|UI-Checksums-Panel]]
-

@@ -19,7 +19,7 @@ Displayed hashes include:
 
 The checksums shown in this panel are intended to answer the question:
 
-> *“Do these images contain the same disk data?”*
+> *"Do these images contain the same disk data?"*
 
 Rather than representing the raw image file in all cases, the checksums are designed
 to reflect the **logical disk contents** in a consistent and meaningful way.

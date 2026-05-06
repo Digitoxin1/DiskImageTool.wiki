@@ -2,7 +2,7 @@
 
 ![File Properties Dialog](assets/File-Properties-Dialog.png)
 
-The **File Properties** dialog allows you to view and modify metadata associated with
+The **File Properties** dialog displays and modifies metadata associated with
 directory entries stored in a disk image.
 
 Depending on the current selection, the dialog operates in either **single-file** or
@@ -13,7 +13,7 @@ Depending on the current selection, the dialog operates in either **single-file*
 
 ## How to Open
 
-- Menu: **Edit → File Properties**
+- Menu: **Edit -> File Properties**
 - Toolbar: **File Properties**
 - Context Menu: **Edit File Properties** (File Panel)
 

@@ -56,7 +56,7 @@ Commands for opening, saving, closing, and exiting disk images.
   Reloads the image from disk while preserving all modifications using the internal modification stack.
 - **New Image**  
   Creates a new disk image using a predefined format and boot sector.  
-  See [[New Disk Image Dialog|Dialog-New-Disk-Image]]
+  See [[New Disk Image|Dialog-New-Disk-Image]]
 - **Save**
 - **Save As**
 - **Save All**
@@ -75,19 +75,19 @@ All changes are tracked using a modification stack and may be undone, redone, or
 ### Commands
 
 - **Boot Sector**  
-  Opens the Boot Sector dialog, allowing inspection and modification of the boot record,
-BIOS Parameter Block (BPB), extended boot fields, and bootstrap code for the active
-image.  
-  See [[Boot Sector Dialog|Dialog-Edit-Boot-Sector]]
+  Opens the Boot Sector dialog for inspection and modification of the boot record,
+  BIOS Parameter Block (BPB), extended boot fields, and bootstrap code for the
+  active image.  
+  See [[Boot Sector|Dialog-Edit-Boot-Sector]]
 - **File Allocation Table**  
-  Opens the File Allocation Table dialog, providing a visual and tabular view of cluster
-allocation and allowing inspection and controlled editing of FAT entries for the
-active image.  
-  See [[File Allocation Table Dialog|Dialog-Edit-FAT]]
+  Opens the File Allocation Table dialog, which provides a visual and tabular view
+  of cluster allocation and supports inspection and controlled editing of FAT
+  entries for the active image.  
+  See [[File Allocation Table|Dialog-Edit-FAT]]
 - **File Properties**  
-  Opens the File Properties dialog, allowing you to view and modify file metadata,
-timestamps, and attributes for the currently selected file or files.  
-  See [[File Properties Dialog|Dialog-Edit-File-Properties]]
+  Opens the File Properties dialog for viewing and modifying file metadata,
+  timestamps, and attributes on the currently selected file or files.  
+  See [[File Properties|Dialog-Edit-File-Properties]]
 - **Export File**  
   Exports the selected entry.  
 
@@ -98,8 +98,8 @@ timestamps, and attributes for the currently selected file or files.
 
   When multiple entries are selected, this becomes **Export Selected Files**.
 - **Replace File**  
-  Opens the Replace File dialog, allowing the contents of an existing file in the image
-to be replaced with data from an external file.   
+  Opens the Replace File dialog, which replaces the contents of an existing file
+  in the image with data from an external file.
 
   Disabled for:
   - 0-byte files
@@ -108,11 +108,11 @@ to be replaced with data from an external file.
 
   Disabled entirely when multiple entries are selected.  
 
-  See [[Replace File Dialog|Dialog-Replace-File]]
+  See [[Replace File|Dialog-Replace-File]]
 - **Import Files**  
   Opens the Import Files dialog and imports files **into the root directory**.
 
-  See [[Import Files Dialog|Dialog-Import-Files]]
+  See [[Import Files|Dialog-Import-Files]]
 - **Undo**
 - **Redo**
 - **Revert Changes**
@@ -165,10 +165,10 @@ See [[Hex Editor|Dialog-Hex-Editor]]
 - **Lost Clusters** *(if applicable)*
 - **Overdump Data** *(if applicable)*
 - **Raw Track Data**  
-  Opens a read-only hex view of decoded raw track data for bitstream images, allowing
-inspection of individual tracks, sector structure, gaps, and low-level formatting
-details.  
-See [[Raw Track Data Dialog|Dialog-Raw-Track-Data]]
+  Opens a read-only hex view of decoded raw track data for bitstream images,
+  exposing individual tracks, sector structure, gaps, and low-level formatting
+  details.  
+  See [[Raw Track Data|Dialog-Raw-Track-Data]]
 - **Entire Disk**
 
 ---
@@ -241,29 +241,29 @@ The Flux menu appears **only after flux hardware is configured** in Options.
   - A Supported Bitstream Image
   - A Flux Image Set  
   Optional conversion from a flux image set is triggered explicitly by the user.  
-  See [[Read Disk Dialog|Dialog-Flux-Read]]
+  See [[Read Disk|Dialog-Flux-Read-Disk]]
 - **Write Disk**  
   Writes the **currently active workspace image** directly to disk using flux hardware.  
   No flux image set is created.  
-  See [[Write Disk Dialog|Dialog-Flux-Write]]
+  See [[Write Disk|Dialog-Flux-Write-Disk]]
 - **Convert Flux Image**  
-  See [[Convert Image Dialog|Dialog-Flux-Convert]]
+  See [[Convert Flux Image|Dialog-Flux-Convert]]
 
 #### Greaseweazle Submenu
 
 - **Erase Disk**  
   Runs the `gw.exe erase` action.  
-  See [[Erase Disk Dialog|Dialog-Flux-Erase]]
+  See [[Erase Disk|Dialog-Flux-Erase]]
 - **Clean Drive**  
-  Runs the `gw.exe clean` action.  
-  Clean a drive in a zig-zag pattern using a cleaning disk.  
-  See [[Clean Drive Dialog|Dialog-Flux-Clean]]
+  Runs the `gw.exe clean` action to clean a drive in a zig-zag pattern using a
+  cleaning disk.  
+  See [[Clean Drive|Dialog-Flux-Clean]]
 - **Device Info**  
-  Runs the `gw.exe info` action and displays results in the text viewer.  
-  Display information about the Greaseweazle setup.
+  Runs the `gw.exe info` action and displays information about the Greaseweazle
+  setup in the text viewer.
 - **Report Bandwidth**  
-  Runs the `gw.exe bandwidth` action and displays results in the text viewer.  
-  Report the available USB bandwidth for the Greaseweazle device.
+  Runs the `gw.exe bandwidth` action and reports the available USB bandwidth for
+  the Greaseweazle device in the text viewer.
 
 ---
 
@@ -281,7 +281,7 @@ Read-only analytical reports for the active image.
   Generates a structured XML report describing the active image's summary,
   boot record, file system, identification, and checksum data.  
   The report is displayed in the XML viewer, where it can be saved to disk.  
-  See [[XML Viewer Dialog|Dialog-XML-Viewer]]
+  See [[XML Viewer|Dialog-XML-Viewer]]
 - **Batch Image Analysis (XML)**  
   Generates a single XML report covering all currently loaded images in the workspace.  
   Enabled only when more than one image is open.
@@ -308,7 +308,7 @@ Application-wide configuration settings.
   Changes take effect **after restarting DiskImageTool**.
 - **Flux Configuration**  
 
-  See [[Flux Configuration Dialog|Dialog-Flux-Configuration]]
+  See [[Flux Configuration|Dialog-Flux-Configuration]]
 
 ---
 
@@ -327,7 +327,7 @@ Access to project information and application details.
 
 ---
 
-## Final Notes
+## Notes
 
 - Most menu actions operate on the **active image**
 - Many menus and controls adapt dynamically based on image type, structure, or hardware availability

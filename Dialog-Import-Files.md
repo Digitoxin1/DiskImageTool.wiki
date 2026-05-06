@@ -2,11 +2,11 @@
 
 ![Import Files Dialog](assets/Import-Files-Dialog.png)
 
-The **Import Files** dialog allows you to import external files and folders from the
-host system into the active disk image.
+The **Import Files** dialog imports external files and folders from the host system
+into the active disk image.
 
 It provides control over the destination directory, filename format, timestamp
-handling, overwrite behavior, and clearly shows how much space and how many
+handling, and overwrite behavior, and clearly reports how much space and how many
 directory entries are required before the import is performed.
 
 Changes are staged and are not applied until **Import** is clicked.
@@ -30,8 +30,8 @@ The Import Files dialog can be opened from multiple locations:
 
 ## Overview
 
-The dialog presents a list of files and folders selected for import and allows you
-to control how those items are added to the disk image.
+The dialog presents a list of files and folders selected for import and provides
+control over how those items are added to the disk image.
 
 Files are grouped by destination directory, and only checked entries are imported.
 
@@ -104,13 +104,13 @@ preserved.
 
 - **Action**  
   What will happen when the file is imported:
-  - **Add** - the file does not exist in the destination and will be added
-  - **Replace** - the file matches an existing entry and **Overwrite existing
+  - **Add** — the file does not exist in the destination and will be added
+  - **Replace** — the file matches an existing entry and **Overwrite existing
     files** is on
-  - **Rename** - the file matches an existing entry but cannot replace it
+  - **Rename** — the file matches an existing entry but cannot replace it
     (either overwrite is off, or the existing entry is of an incompatible type
     such as a directory or volume label)
-  - **Skip** - the file is unchecked or is too large to fit in the image
+  - **Skip** — the file is unchecked or is too large to fit in the image
 
 - **Size**  
   Size of the source file.

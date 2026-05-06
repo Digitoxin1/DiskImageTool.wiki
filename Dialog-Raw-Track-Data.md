@@ -12,7 +12,7 @@ of low-level disk structure rather than editing.
 
 ## How to Open
 
-- Menu: **Hex → Raw Track Data**
+- Menu: **Hex -> Raw Track Data**
 - Submenu:
   - **All Tracks**
   - Individual track selections (for example, Track 0.0, Track 0.1)
@@ -201,7 +201,7 @@ The context menu mirrors toolbar functionality:
 The status bar displays real-time information for the current cursor position or
 selection within the track.
 
-These values update automatically as you move the cursor or change the selection.
+These values update automatically as the cursor moves or the selection changes.
 
 - **Offset (h)**  
   The hexadecimal offset of the cursor, or the start of the current selection.

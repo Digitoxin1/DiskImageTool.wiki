@@ -2,12 +2,35 @@
 
 ![Hex Editor Dialog](assets/Hex-Editor-Dialog.png)
 
-DiskImageTool uses a single, shared hex editor for all hex-based views. Different menu
-options open the editor with a different **scope**, but the editor itself, its tools,
-and its behavior remain consistent.
+The **Hex Editor** is a single, shared editor used for every hex-based view in
+DiskImageTool. Different commands open the editor with a different **scope**, but the
+editor itself, its tools, and its behavior remain consistent across all views.
 
 The hex editor allows modification of **existing data only**. Bytes may be overwritten,
 but data cannot be inserted or deleted.
+
+---
+
+## How to Open
+
+The Hex Editor is opened by a number of commands across the application:
+
+- Menu: **Hex -> Boot Sector**
+- Menu: **Hex -> File Allocation Table**
+- Menu: **Hex -> Root Directory** *(when no subdirectories exist)*
+- Menu: **Hex -> Directory** *(submenu listing each subdirectory, when present)*
+- Menu: **Hex -> Free Clusters with Data** *(when applicable)*
+- Menu: **Hex -> Bad Sectors** *(when applicable)*
+- Menu: **Hex -> Lost Clusters** *(when applicable)*
+- Menu: **Hex -> Overdump Data** *(when applicable)*
+- Menu: **Hex -> Entire Disk**
+- Toolbar: **View File**
+- Context Menu: **View File**, **View Directory**, **View Root Directory**,
+  **View Parent Directory**, **View Crosslinked Files** (see
+  [[Directory and File Panel|UI-Directory-and-File-Panel]])
+- Double-clicking a binary file in the directory and file panel
+
+Each entry point determines which portion of the disk image is exposed to the editor.
 
 ---
 
@@ -204,8 +227,8 @@ Examples include:
   Sector 0
 
 - **File Allocation Table**  
-  FAT 1 (Sector 1–2)  
-  FAT 2 (Sector 3–4)
+  FAT 1 (Sector 1-2)  
+  FAT 2 (Sector 3-4)
 
 - **Root Directory**  
   Sector ranges occupied by the directory

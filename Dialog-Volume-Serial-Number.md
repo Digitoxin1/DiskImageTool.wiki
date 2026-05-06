@@ -20,8 +20,8 @@ dialog:
 ## Overview
 
 DOS derives a disk's Volume Serial Number from the system date and time at the
-moment the disk is formatted. This dialog lets you reproduce the same
-calculation from any date and time, which is useful when:
+moment the disk is formatted. This dialog reproduces the same calculation from
+any date and time, which is useful when:
 
 - Re-creating a disk that originally had a known format date.
 - Matching a specific serial number for archival or test purposes.

@@ -19,7 +19,7 @@ The alternate mode is controlled by:
 When this option is enabled, the main window no longer accepts a direct drop;
 instead, drop operations first open the File Drop dialog as a landing target,
 and the dropped items are then forwarded to the
-[[Import Files Dialog|Dialog-Import-Files]].
+[[Import Files|Dialog-Import-Files]].
 
 ---
 
@@ -40,7 +40,7 @@ files without having to drop directly onto an already-busy main window.
 ## Notes
 
 - No options are set from this dialog. Options are chosen in the
-  [[Import Files Dialog|Dialog-Import-Files]] that follows.
+  [[Import Files|Dialog-Import-Files]] that follows.
 - When the **Import using Drag and Drop** option is disabled (the default),
   dropping files directly onto the main window produces the same result
   without first showing this dialog.

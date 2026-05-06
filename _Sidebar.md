@@ -9,7 +9,7 @@
 
 - [[Menu Bar|UI-Menu-Bar]]
 - [[Toolbar|UI-Toolbar]]
-- [[Image Selection Dropdown|UI-Image-Selection-Dropdown]] 
+- [[Image Selection Dropdown|UI-Image-Selection-Dropdown]]
 - [[Summary Panel|UI-Summary-Panel]]
 - [[Checksums Panel|UI-Checksums-Panel]]
 - [[Directory and File Panel|UI-Directory-and-File-Panel]]
@@ -54,5 +54,3 @@
 - [[Generate Volume Serial Number|Dialog-Volume-Serial-Number]]
 - [[Image Scan Progress|Dialog-Item-Scan]]
 - [[Save All Prompt|Dialog-Save-All]]
-
-

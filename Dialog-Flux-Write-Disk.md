@@ -170,7 +170,7 @@ Additional details appear when applicable:
 - **Retries: nn** — Displayed if retries occurred
 - **Sectors: nn bad** — Displayed if bad sectors were detected
 - **Bad Sector Ids** — Lists affected sector IDs grouped into ranges  
-  (for example: `1–2, 4–5, 9`)
+  (for example: `1-2, 4-5, 9`)
 
 ---
 
@@ -224,7 +224,7 @@ The status bar displays live information during the write process:
   Displays the total number of bad sectors detected during the write operation.
   This item appears only when one or more bad sectors are found.
 
-- **Mode**
+- **Mode**  
   Displays the current write mode (Bitstream Image, Sector Image)
 
 ---

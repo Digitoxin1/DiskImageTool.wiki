@@ -12,7 +12,7 @@ behavior.
 
 ## How to Open
 
-- Menu: **Flux → Greaseweazle → Clean Drive**
+- Menu: **Flux -> Greaseweazle -> Clean Drive**
 
 This dialog is available only when Greaseweazle support is configured.
 

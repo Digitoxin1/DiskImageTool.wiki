@@ -13,12 +13,12 @@ contain interactive controls.
 
 ## Purpose
 
-The status bar is designed to answer questions such as:
+The status bar is designed to surface information such as:
 
-- *What is the current state of the active image?*
-- *Are there unsaved changes?*
-- *How many images or files am I working with?*
-- *What file location am I currently inspecting?*
+- The current state of the active image
+- Whether there are unsaved changes
+- The number of images and files in the workspace
+- The location currently being inspected
 
 Displayed values update automatically as the workspace state changes.
 
@@ -109,7 +109,7 @@ Displays the starting track of the selected file.
 
 ---
 
-## Behavior Notes
+## Notes
 
 - Status bar values always reflect the **active image**
 - Fields appear and disappear dynamically based on context

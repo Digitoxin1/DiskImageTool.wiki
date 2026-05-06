@@ -25,8 +25,8 @@ last search criteria without reopening the dialog.
 
 The Find dialog offers two search modes:
 
-- **Hex** - locate a byte sequence supplied as hexadecimal.
-- **Text** - locate an ASCII text string, with optional case sensitivity.
+- **Hex** — locate a byte sequence supplied as hexadecimal.
+- **Text** — locate an ASCII text string, with optional case sensitivity.
 
 The last used mode and search string are remembered for the lifetime of the
 current editor session, so a subsequent **Find Next** continues from the

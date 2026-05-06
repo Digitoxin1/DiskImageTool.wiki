@@ -2,10 +2,10 @@
 
 ![Replace File Dialog](assets/Replace-File-Dialog.png)
 
-The **Replace File** dialog allows you to replace the contents of an existing file in
-the disk image with data from an external file.
+The **Replace File** dialog replaces the contents of an existing file in the disk
+image with data from an external file.
 
-The replacement preserves the file’s directory entry while updating its data,
+The replacement preserves the file's directory entry while updating its data,
 timestamps, and size as needed.
 
 Changes are staged and are not applied until **Replace** is clicked.
@@ -14,7 +14,7 @@ Changes are staged and are not applied until **Replace** is clicked.
 
 ## How to Open
 
-- Menu: **Edit → Replace File**
+- Menu: **Edit -> Replace File**
 - Toolbar: **Replace File**
 - Context Menu: **Replace File** (File Panel)
 
@@ -30,8 +30,8 @@ This dialog is only available for valid files and is disabled for:
 The dialog compares the **original file** in the image with the **new file** selected
 from the host system.
 
-Both sides are presented side-by-side so you can clearly see what will change before
-applying the replacement.
+Both sides are presented side-by-side, making the resulting changes clear before
+the replacement is applied.
 
 ---
 
@@ -61,8 +61,8 @@ This includes:
 - Last written date
 - File size
 
-Each item includes a checkbox that allows you to control which attributes will be
-copied to the replaced file.
+Each item includes a checkbox that controls which attributes are copied to the
+replaced file.
 
 ---
 
@@ -98,7 +98,7 @@ This provides a final confirmation of the operation before it is applied.
 
 ## Notes
 
-- The file’s directory entry is preserved
+- The file's directory entry is preserved
 - Cluster allocation may change if the new file size differs
 - Replacement operations are fully undoable
 - The dialog operates on the **active image**

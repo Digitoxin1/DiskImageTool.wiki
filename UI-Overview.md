@@ -15,7 +15,7 @@ diving into detailed feature documentation.
 The main window is divided into several functional areas:
 
 1. **Menu Bar**  
-   Provides access to all major application features. 
+   Provides access to all major application features.
 
    See [[Menu Bar|UI-Menu-Bar]] for full details.
 
@@ -31,8 +31,8 @@ The main window is divided into several functional areas:
 
    See [[Image Selection Dropdown|UI-Image-Selection-Dropdown]] for details.  
 
-   Images can be opened using **File → Open**, or by dragging and dropping
-supported image files directly onto the application window.
+   Images can be opened using **File -> Open**, or by dragging and dropping
+   supported image files directly onto the application window.
 
 4. **Summary and Checksums Panels**  
    Displays identification, structural details, and verification data for the
@@ -44,7 +44,7 @@ supported image files directly onto the application window.
    for details.
 
 5. **Directory and File Panel**  
-   Displays the contents of the active image’s filesystem in a grouped, sortable view.
+   Displays the contents of the active image's filesystem in a grouped, sortable view.
    Files are organized by directory, with the root always shown as **(Root)** and
    subdirectories listed in their on-disk enumeration order.
 
@@ -80,15 +80,12 @@ At any time:
 
 ---
 
-## Navigation
-
-Detailed documentation for each UI area is available:
+## See Also
 
 - [[Menu Bar|UI-Menu-Bar]]
 - [[Toolbar|UI-Toolbar]]
-- [[Image Selection Dropdown|UI-Image-Selection-Dropdown]] 
+- [[Image Selection Dropdown|UI-Image-Selection-Dropdown]]
 - [[Summary Panel|UI-Summary-Panel]]
 - [[Checksums Panel|UI-Checksums-Panel]]
 - [[Directory and File Panel|UI-Directory-and-File-Panel]]
 - [[Status Bar|UI-Status-Bar]]
-

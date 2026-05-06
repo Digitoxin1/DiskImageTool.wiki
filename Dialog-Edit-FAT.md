@@ -13,7 +13,7 @@ filesystem inconsistencies.
 
 ## How to Open
 
-- Menu: **Edit → File Allocation Table**
+- Menu: **Edit -> File Allocation Table**
 
 If multiple FAT copies exist, the active FAT is determined by the current FAT
 selection.
@@ -46,7 +46,7 @@ and unusual allocation patterns.
 The cluster map uses color to convey allocation state and potential issues at a glance.
 
 - **Blue** — Allocated clusters  
-  Indicates clusters that are part of a file’s allocation chain.
+  Indicates clusters that are part of a file's allocation chain.
 
 - **White** — Unallocated clusters  
   Indicates free space that is not currently assigned to any file.
@@ -62,7 +62,7 @@ The cluster map uses color to convey allocation state and potential issues at a 
 When hovering over an **allocated cluster**, all clusters associated with the same
 file are highlighted in **green**.
 
-This makes it easy to visually trace a file’s cluster chain and identify fragmentation
+This makes it easy to visually trace a file's cluster chain and identify fragmentation
 or unexpected allocation patterns.
 
 ---
